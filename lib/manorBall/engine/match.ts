@@ -30,7 +30,7 @@ import {
   type Side,
   type TeamState,
 } from './entities'
-import { InputController, powerFromHold } from './input'
+import { InputController, passPowerFromHold, powerFromHold } from './input'
 import { angleDiff, angleTo, clamp, dist, gauss, mulberry32, rotateToward, type Rng } from './math'
 import { integrateBall, predictAt, projectToLine } from './physics'
 
@@ -535,7 +535,7 @@ export class Match {
     if (tackle) this.startSlide(a)
     if (this.ball.owner === a) {
       if (shoot !== null) this.doShoot(a, a.facing, powerFromHold(shoot))
-      else if (pass !== null) this.doPass(a, a.facing, powerFromHold(pass))
+      else if (pass !== null) this.doPass(a, a.facing, passPowerFromHold(pass))
     }
   }
 
@@ -1669,9 +1669,10 @@ export class Match {
       const pr = this.input.consumeRelease('pass')
       const sr = this.input.consumeRelease('shoot')
       if (pr !== null || sr !== null) {
-        const power = powerFromHold((sr ?? pr) as number)
+        const hold = (sr ?? pr) as number
         const shot = p.type === 'penalty' || (p.type === 'freekick' && sr !== null)
         const kind = p.type === 'throw' ? 'throw' : shot ? 'shoot' : 'pass'
+        const power = kind === 'pass' ? passPowerFromHold(hold) : powerFromHold(hold)
         const lob = p.type === 'corner' || p.type === 'goalkick' ? true : power > 0.74
         this.execPiece(kind, taker.facing, power, lob)
         return
@@ -1865,7 +1866,7 @@ export class Match {
       const r = pr ?? sr
       if (r !== null) {
         go = true
-        power = powerFromHold(r)
+        power = passPowerFromHold(r)
         angle = taker.facing
       } else if (this.phaseT > 8) {
         go = true

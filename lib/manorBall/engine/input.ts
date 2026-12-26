@@ -225,3 +225,10 @@ export class InputController {
 
 /** Converts a hold time to kick power in 0.12..1 (a tap is a short, soft kick). */
 export const powerFromHold = (seconds: number) => Math.min(1, 0.12 + (0.88 * seconds) / FULL_CHARGE)
+
+/** Weakest (tapped) pass power. It rolls the ball roughly 210 units, about half of a fully charged pass. */
+export const MIN_PASS_POWER = 0.5
+
+/** Converts a hold time to pass power in MIN_PASS_POWER..1, so a plain tap still travels a useful distance. */
+export const passPowerFromHold = (seconds: number) =>
+  Math.min(1, MIN_PASS_POWER + ((1 - MIN_PASS_POWER) * seconds) / FULL_CHARGE)
