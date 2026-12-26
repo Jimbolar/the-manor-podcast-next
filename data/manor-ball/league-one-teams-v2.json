@@ -1,0 +1,6914 @@
+{
+  "afc-wimbledon": {
+    "slug": "afc-wimbledon",
+    "name": "AFC Wimbledon",
+    "shortName": "Wimbledon",
+    "kits": {
+      "home": {
+        "shirt": "#003399",
+        "trim": "#FFD100",
+        "shorts": "#003399",
+        "socks": "#003399"
+      },
+      "away": {
+        "shirt": "#FFD100",
+        "trim": "#003399",
+        "shorts": "#FFD100",
+        "socks": "#FFD100"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#003399",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#F97316"
+    },
+    "ratings": {
+      "overall": 74,
+      "attack": 72,
+      "midfield": 74,
+      "defence": 76
+    },
+    "startingXI": [
+      {
+        "id": "afc-wimbledon-8",
+        "name": "Jozef Bursik",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "afc-wimbledon-1",
+        "name": "Steev Sedun",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "afc-wimbledon-5",
+        "name": "Ahron Sahsu",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-6",
+        "name": "Rian Jonsen",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-7",
+        "name": "Isaak Ohgundere",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-3",
+        "name": "Alister Smyth",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "afc-wimbledon-4",
+        "name": "Miles Hippolyt",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-9",
+        "name": "Olly Harrisun",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "afc-wimbledon-2",
+        "name": "Jaiden Stoklee",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "afc-wimbledon-15",
+        "name": "Harrie Kornik",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-20",
+        "name": "Markuz Broun",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "afc-wimbledon-10",
+        "name": "Jahmes Tillee",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 7,
+          "tackling": 8,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "afc-wimbledon-11",
+        "name": "Kallum Maycok",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "afc-wimbledon-12",
+        "name": "Zak Nelsen",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "afc-wimbledon-13",
+        "name": "Andee Yiahdom",
+        "position": "DEF",
+        "number": 15,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-17",
+        "name": "Stehven Sehssegnon",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-22",
+        "name": "Duhjuan Rihchards",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "afc-wimbledon-23",
+        "name": "Harrie Hehdges",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "barnsley": {
+    "slug": "barnsley",
+    "name": "Barnsley",
+    "shortName": "Barnsley",
+    "kits": {
+      "home": {
+        "shirt": "#D71920",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#D71920"
+      },
+      "away": {
+        "shirt": "#1E293B",
+        "trim": "#D71920",
+        "shorts": "#1E293B",
+        "socks": "#1E293B"
+      },
+      "third": {
+        "shirt": "#1E293B",
+        "trim": "#D71920",
+        "shorts": "#1E293B",
+        "socks": "#1E293B"
+      },
+      "gk": "#10B981"
+    },
+    "ratings": {
+      "overall": 76,
+      "attack": 71,
+      "midfield": 78,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "barnsley-9",
+        "name": "Cyran Slickar",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "barnsley-3",
+        "name": "Arlee Kaee",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "barnsley-4",
+        "name": "Sahm Gahle",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "barnsley-7",
+        "name": "Tyrehse Nohslin",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "barnsley-10",
+        "name": "Connaw O'Riohrdan",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "barnsley-1",
+        "name": "Kameron Mcgeahan",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "barnsley-2",
+        "name": "Patrik Kellie",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "barnsley-5",
+        "name": "Rehyes Clearee",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "barnsley-15",
+        "name": "Makenzy Kihrk",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "barnsley-19",
+        "name": "Tobie Ahdeyemo",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "barnsley-21",
+        "name": "Behn Hahmed Towre",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "barnsley-6",
+        "name": "Vihmal Yohganathan",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "barnsley-8",
+        "name": "Luka Konnell",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "barnsley-12",
+        "name": "Rylahn Brownly",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "barnsley-16",
+        "name": "Luhke Alkor",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "barnsley-13",
+        "name": "Jak Sheferd",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "barnsley-18",
+        "name": "Johnathan Blahnd",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "barnsley-20",
+        "name": "Ahmani Rihchards",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "blackpool": {
+    "slug": "blackpool",
+    "name": "Blackpool",
+    "shortName": "Blackpool",
+    "kits": {
+      "home": {
+        "shirt": "#F68712",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#F68712"
+      },
+      "away": {
+        "shirt": "#0F172A",
+        "trim": "#F68712",
+        "shorts": "#0F172A",
+        "socks": "#0F172A"
+      },
+      "third": {
+        "shirt": "#0F172A",
+        "trim": "#F68712",
+        "shorts": "#0F172A",
+        "socks": "#0F172A"
+      },
+      "gk": "#3B82F6"
+    },
+    "ratings": {
+      "overall": 77,
+      "attack": 75,
+      "midfield": 74,
+      "defence": 82
+    },
+    "startingXI": [
+      {
+        "id": "blackpool-2",
+        "name": "Bailie Peacok-Farrell",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "blackpool-1",
+        "name": "Olivar Casie",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "blackpool-3",
+        "name": "Johrdan Wihlliams",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "blackpool-6",
+        "name": "Zacharie Ahshworth",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "blackpool-10",
+        "name": "Finlie Muhnroe",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "blackpool-4",
+        "name": "Johsh Bowlar",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "blackpool-5",
+        "name": "Alby Mohrgan",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "blackpool-7",
+        "name": "Karoie Andersen",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "blackpool-8",
+        "name": "Diohn Chahrles",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "blackpool-9",
+        "name": "Tohm Bloxum",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "blackpool-12",
+        "name": "Jerrie Yahtes",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "blackpool-11",
+        "name": "Johrdan Brohwn",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "blackpool-14",
+        "name": "Geohrge Hohneyman",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "blackpool-15",
+        "name": "Leighten Clarksun",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "blackpool-13",
+        "name": "Ihlmari Nihskanen",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "blackpool-16",
+        "name": "CJ Hamiltun",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "blackpool-25",
+        "name": "Olly Huntar",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "blackpool-19",
+        "name": "Dahle Taylaw",
+        "position": "FWD",
+        "number": 24,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "bradford-city": {
+    "slug": "bradford-city",
+    "name": "Bradford City",
+    "shortName": "Bradford",
+    "kits": {
+      "home": {
+        "shirt": "#6A1B31",
+        "trim": "#F59E0B",
+        "shorts": "#111827",
+        "socks": "#6A1B31"
+      },
+      "away": {
+        "shirt": "#FFFFFF",
+        "trim": "#6A1B31",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#6A1B31",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#10B981"
+    },
+    "ratings": {
+      "overall": 74,
+      "attack": 70,
+      "midfield": 73,
+      "defence": 80
+    },
+    "startingXI": [
+      {
+        "id": "bradford-city-2",
+        "name": "John Mkcracken",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "bradford-city-1",
+        "name": "Ahden Bahldwin",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bradford-city-5",
+        "name": "Mahtthew Penningten",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bradford-city-9",
+        "name": "Geohrge Prahtt",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "bradford-city-13",
+        "name": "Macaulaee Gillesfey",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 5,
+          "tackling": 8,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "bradford-city-3",
+        "name": "Kallum Connollee",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bradford-city-4",
+        "name": "Ibow Touraie",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "bradford-city-6",
+        "name": "Ahntoni Sarsevic",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 8,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "bradford-city-7",
+        "name": "Kahyden Jacksun",
+        "position": "MID",
+        "number": 11,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bradford-city-8",
+        "name": "Jahke Beeslie",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bradford-city-15",
+        "name": "Nik Pohwell",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "bradford-city-17",
+        "name": "Stefen Humfrys",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bradford-city-12",
+        "name": "Bobbee Pointun",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "bradford-city-14",
+        "name": "Wihll Swahn",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "bradford-city-10",
+        "name": "Johsh Neuhfville",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bradford-city-11",
+        "name": "Ahdam Fillips",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bradford-city-16",
+        "name": "Coree O'Kieffe",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "bradford-city-18",
+        "name": "Keeran Mohrgan",
+        "position": "MID",
+        "number": 42,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "bromley": {
+    "slug": "bromley",
+    "name": "Bromley",
+    "shortName": "Bromley",
+    "kits": {
+      "home": {
+        "shirt": "#FFFFFF",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#FFFFFF"
+      },
+      "away": {
+        "shirt": "#DC2626",
+        "trim": "#FFFFFF",
+        "shorts": "#DC2626",
+        "socks": "#DC2626"
+      },
+      "third": {
+        "shirt": "#DC2626",
+        "trim": "#FFFFFF",
+        "shorts": "#DC2626",
+        "socks": "#DC2626"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 74,
+      "attack": 70,
+      "midfield": 76,
+      "defence": 77
+    },
+    "startingXI": [
+      {
+        "id": "bromley-8",
+        "name": "Shahmal Geohrge",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "bromley-1",
+        "name": "Markus Ihfill",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bromley-5",
+        "name": "Omer Sohwunmi",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "bromley-6",
+        "name": "Kahmarl Grahnt",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "bromley-13",
+        "name": "Jakob Mendee",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "bromley-2",
+        "name": "Kahmil Konteh",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bromley-3",
+        "name": "Mihtchell Pinnok",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bromley-4",
+        "name": "Geohrge Sahville",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bromley-9",
+        "name": "Victaw Ahdeboyejo",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "bromley-10",
+        "name": "Mihchael Cheak",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "bromley-23",
+        "name": "Nikke Kahbamba",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "bromley-11",
+        "name": "JJ Mckyrnan",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "bromley-12",
+        "name": "Wihlliam Hondermark",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "bromley-7",
+        "name": "Coree Whitlie",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "bromley-14",
+        "name": "Johdi Johnes",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "bromley-20",
+        "name": "Ehthon Archar",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "bromley-18",
+        "name": "Mikkel Millor",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "bromley-19",
+        "name": "Behn Thompsun",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "burton-albion": {
+    "slug": "burton-albion",
+    "name": "Burton Albion",
+    "shortName": "Burton",
+    "kits": {
+      "home": {
+        "shirt": "#FACC15",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#FACC15"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#FACC15",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#111827",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#06B6D4"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 71,
+      "midfield": 74,
+      "defence": 80
+    },
+    "startingXI": [
+      {
+        "id": "burton-albion-1",
+        "name": "Corie Adday",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "burton-albion-3",
+        "name": "Kurtis Tihlt",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "burton-albion-4",
+        "name": "Tobee Sibbik",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "burton-albion-11",
+        "name": "Geohrge Ehvans",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "burton-albion-12",
+        "name": "Fihnn Dehlap",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 5,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "burton-albion-2",
+        "name": "Kehgs Chauhke",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "burton-albion-5",
+        "name": "Charlee Webstor",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "burton-albion-6",
+        "name": "Rafael Bohrges Rohdrigues",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "burton-albion-15",
+        "name": "Gbehmi Ahrubi",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "burton-albion-17",
+        "name": "Mahtthew Dehnnis",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "burton-albion-19",
+        "name": "Mahrk O'Mahonie",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "burton-albion-7",
+        "name": "Kaylan Vikkers",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 6,
+          "passing": 9,
+          "tackling": 6,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "burton-albion-8",
+        "name": "Suhlyman Kruballie",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "burton-albion-9",
+        "name": "Jak Armor",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "burton-albion-10",
+        "name": "Wihll Coller",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "burton-albion-13",
+        "name": "Kyrahn Lofthowse",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "burton-albion-16",
+        "name": "Ehmeka Adeele",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "burton-albion-26",
+        "name": "Sahmuel Ohyemade",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "cambridge-united": {
+    "slug": "cambridge-united",
+    "name": "Cambridge",
+    "shortName": "Cambridge",
+    "kits": {
+      "home": {
+        "shirt": "#F59E0B",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#F59E0B"
+      },
+      "away": {
+        "shirt": "#1E3A8A",
+        "trim": "#FFFFFF",
+        "shorts": "#1E3A8A",
+        "socks": "#1E3A8A"
+      },
+      "third": {
+        "shirt": "#1E3A8A",
+        "trim": "#FFFFFF",
+        "shorts": "#1E3A8A",
+        "socks": "#1E3A8A"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 73,
+      "midfield": 75,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "cambridge-united-1",
+        "name": "Jahke Eestwood",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "cambridge-united-2",
+        "name": "Kathal Hehffernan",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "cambridge-united-5",
+        "name": "Kehlland Wahtts",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "cambridge-united-8",
+        "name": "Kallum Perree",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "cambridge-united-18",
+        "name": "Patrik Bauar",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 5,
+          "tackling": 7,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "cambridge-united-3",
+        "name": "Liahm Behnnett",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "cambridge-united-4",
+        "name": "Behn Knit",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "cambridge-united-6",
+        "name": "Dominik Bahll",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "cambridge-united-10",
+        "name": "Gahssan Yahyay",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "cambridge-united-13",
+        "name": "Lowis Ahppere",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "cambridge-united-23",
+        "name": "Shahyne Laverie",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "cambridge-united-7",
+        "name": "Sak Brahdshaw",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "cambridge-united-9",
+        "name": "Pellee Ruddok Mpansu",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "cambridge-united-12",
+        "name": "Sullaie Kaykai",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "cambridge-united-11",
+        "name": "Isaak Heeth",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "cambridge-united-14",
+        "name": "Ohwen Mohxon",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "cambridge-united-15",
+        "name": "Raies Bahngura-Williams",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "cambridge-united-16",
+        "name": "Shahne Mclowghlin",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      }
+    ]
+  },
+  "doncaster-rovers": {
+    "slug": "doncaster-rovers",
+    "name": "Doncaster",
+    "shortName": "Doncaster",
+    "kits": {
+      "home": {
+        "shirt": "#DC2626",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#DC2626"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#FACC15",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#111827",
+        "trim": "#FACC15",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "gk": "#10B981"
+    },
+    "ratings": {
+      "overall": 74,
+      "attack": 71,
+      "midfield": 74,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "doncaster-rovers-1",
+        "name": "Tommee Sihmkin",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "doncaster-rovers-4",
+        "name": "Jak Seniaw",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "doncaster-rovers-6",
+        "name": "Seen Grehhan",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-7",
+        "name": "Neihll Byrne",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-10",
+        "name": "Jamy Sterrie",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-2",
+        "name": "Ohwen Bailee",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "doncaster-rovers-3",
+        "name": "Robbee Gohtts",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-8",
+        "name": "Isaak Hutchinsen",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-5",
+        "name": "Alfee Maee",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "doncaster-rovers-11",
+        "name": "Brahndon Hahnlan",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "doncaster-rovers-20",
+        "name": "Jahmes Kollins",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "doncaster-rovers-14",
+        "name": "Johrdan Thohmas",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "doncaster-rovers-9",
+        "name": "Geohrge Broahdbent",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "doncaster-rovers-12",
+        "name": "Leohn Ahyinde",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "doncaster-rovers-23",
+        "name": "Baylee Mkcann",
+        "position": "MID",
+        "number": 47,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "doncaster-rovers-17",
+        "name": "Hakieb Ahdelakun",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-18",
+        "name": "Tohmmi O'Reillie",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "doncaster-rovers-19",
+        "name": "Dahrren Robinsen",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "huddersfield-town": {
+    "slug": "huddersfield-town",
+    "name": "Huddersfield",
+    "shortName": "Huddersfield",
+    "kits": {
+      "home": {
+        "shirt": "#2563EB",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#111827"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#EC4899",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#111827",
+        "trim": "#EC4899",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "gk": "#F97316"
+    },
+    "ratings": {
+      "overall": 82,
+      "attack": 81,
+      "midfield": 84,
+      "defence": 80
+    },
+    "startingXI": [
+      {
+        "id": "huddersfield-town-1",
+        "name": "Mahtt Yowng",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "huddersfield-town-5",
+        "name": "Rahdinio Balkar",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "huddersfield-town-6",
+        "name": "Ihbane Bohwat",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "huddersfield-town-12",
+        "name": "Seen Rowghan",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "huddersfield-town-13",
+        "name": "Murraee Wallase",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "huddersfield-town-2",
+        "name": "Ihlias Brohnkhorst",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 9,
+          "tackling": 8,
+          "overall": 8.2
+        }
+      },
+      {
+        "id": "huddersfield-town-3",
+        "name": "Dehrensili Fehrnandes",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 9,
+          "passing": 10,
+          "tackling": 8,
+          "overall": 9.0
+        }
+      },
+      {
+        "id": "huddersfield-town-4",
+        "name": "Joe Taylaw",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 9,
+          "tackling": 8,
+          "overall": 9.0
+        }
+      },
+      {
+        "id": "huddersfield-town-8",
+        "name": "Ashlie Fletchar",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 9,
+          "passing": 8,
+          "tackling": 5,
+          "overall": 7.8
+        }
+      },
+      {
+        "id": "huddersfield-town-16",
+        "name": "Bohjan Radulovik",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 5,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "huddersfield-town-21",
+        "name": "Samsun Tohvide",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 5,
+          "overall": 6.5
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "huddersfield-town-7",
+        "name": "Kameron Humfreys",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 10,
+          "tackling": 8,
+          "overall": 8.2
+        }
+      },
+      {
+        "id": "huddersfield-town-10",
+        "name": "Bahli Muhmba",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 8,
+          "tackling": 8,
+          "overall": 8.0
+        }
+      },
+      {
+        "id": "huddersfield-town-11",
+        "name": "Markus Hahrness",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 8,
+          "overall": 8.0
+        }
+      },
+      {
+        "id": "huddersfield-town-9",
+        "name": "Archee Kollins",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.8
+        }
+      },
+      {
+        "id": "huddersfield-town-14",
+        "name": "Ryahn Ledsun",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.8
+        }
+      },
+      {
+        "id": "huddersfield-town-15",
+        "name": "Josef Loa",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "huddersfield-town-17",
+        "name": "Jaie Smith-Swaee",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      }
+    ]
+  },
+  "leicester-city": {
+    "slug": "leicester-city",
+    "name": "Leicester City",
+    "shortName": "Leicester",
+    "kits": {
+      "home": {
+        "shirt": "#003090",
+        "trim": "#FDBE11",
+        "shorts": "#FFFFFF",
+        "socks": "#003090"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#38BDF8",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#111827",
+        "trim": "#38BDF8",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 76,
+      "attack": 71,
+      "midfield": 76,
+      "defence": 80
+    },
+    "startingXI": [
+      {
+        "id": "leicester-city-3",
+        "name": "Ahlex Mccarthie",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "leicester-city-1",
+        "name": "Luhke Thohmas",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "leicester-city-4",
+        "name": "Harrie Sowttar",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "leicester-city-8",
+        "name": "Wahrren O'Hohra",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "leicester-city-10",
+        "name": "Kaleb Ohkoli",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "leicester-city-2",
+        "name": "Wihll Ahlves",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "leicester-city-5",
+        "name": "Sammee Braybrueke",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "leicester-city-6",
+        "name": "Lowis Pahge",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leicester-city-9",
+        "name": "Johhn Luhndstram",
+        "position": "MID",
+        "number": 11,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leicester-city-7",
+        "name": "Ehmil Riihs Jahkobsen",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leicester-city-20",
+        "name": "Ahdmir Bristrik",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "leicester-city-11",
+        "name": "Liahm Kullen",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leicester-city-12",
+        "name": "Kahmari Dohyle",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "leicester-city-15",
+        "name": "Wehs Buhrns",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "leicester-city-14",
+        "name": "Bobbie De Kordova-Reid",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "leicester-city-17",
+        "name": "Harree Hohwell",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "leicester-city-18",
+        "name": "Conaw Chahplin",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "leicester-city-21",
+        "name": "Wihlliam Smahllbone",
+        "position": "MID",
+        "number": 45,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "leyton-orient": {
+    "slug": "leyton-orient",
+    "name": "Leyton Orient",
+    "shortName": "Leyton Orient",
+    "kits": {
+      "home": {
+        "shirt": "#E11D48",
+        "trim": "#FFFFFF",
+        "shorts": "#E11D48",
+        "socks": "#E11D48"
+      },
+      "away": {
+        "shirt": "#FFFFFF",
+        "trim": "#E11D48",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#E11D48",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 72,
+      "midfield": 76,
+      "defence": 76
+    },
+    "startingXI": [
+      {
+        "id": "leyton-orient-3",
+        "name": "Nahthan Baxtor",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "leyton-orient-1",
+        "name": "Finlie Stehvens",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "leyton-orient-5",
+        "name": "Josef Ohlowu",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "leyton-orient-8",
+        "name": "Wihlliam Forrestar",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "leyton-orient-11",
+        "name": "Alfee Gihlchrist",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "leyton-orient-2",
+        "name": "Ihdris El Mizowni",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leyton-orient-6",
+        "name": "Alexandor Gihlbert",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "leyton-orient-7",
+        "name": "Yuhsuf Ahkhamrich",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leyton-orient-4",
+        "name": "Jase Kahbia",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "leyton-orient-17",
+        "name": "Dahne Skarlett",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "leyton-orient-25",
+        "name": "Theo Ahrchibald",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.5
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "leyton-orient-10",
+        "name": "Isaak Hahyden",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "leyton-orient-14",
+        "name": "Ahrmando Dohbra",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "leyton-orient-20",
+        "name": "Dehmetri Mihtchell",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "leyton-orient-9",
+        "name": "Charlee Wehllens",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "leyton-orient-12",
+        "name": "Aahron Connollie",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "leyton-orient-18",
+        "name": "Tonie Sprihngett",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "leyton-orient-16",
+        "name": "Jahmes Mohrris",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      }
+    ]
+  },
+  "luton-town": {
+    "slug": "luton-town",
+    "name": "Luton Town",
+    "shortName": "Luton",
+    "kits": {
+      "home": {
+        "shirt": "#F97316",
+        "trim": "#002D62",
+        "shorts": "#002D62",
+        "socks": "#F97316"
+      },
+      "away": {
+        "shirt": "#FFFFFF",
+        "trim": "#F97316",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#F97316",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 79,
+      "attack": 77,
+      "midfield": 81,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "luton-town-8",
+        "name": "Jahmes Shee",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "luton-town-1",
+        "name": "Geohrge Johnsten",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "luton-town-3",
+        "name": "Mahds Juehl Ahndersen",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "luton-town-5",
+        "name": "Isayah Johnes",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "luton-town-11",
+        "name": "Hakeam Ohdoffin",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "luton-town-2",
+        "name": "Liahm Wahlsh",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "luton-town-6",
+        "name": "Kasee Palmor",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.8
+        }
+      },
+      {
+        "id": "luton-town-7",
+        "name": "Jamy Donlee",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "luton-town-4",
+        "name": "Nahhki Wehlls",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "luton-town-15",
+        "name": "Kallum Mahrshall",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "luton-town-24",
+        "name": "Dehvante Kole",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "luton-town-9",
+        "name": "Johrdan Klark",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 6,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "luton-town-10",
+        "name": "Jahke Rihchards",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "luton-town-16",
+        "name": "Daneel Gohre",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "luton-town-13",
+        "name": "Ehmilio Lawrense",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "luton-town-17",
+        "name": "Tudaw Mehndel-Idowu",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "luton-town-21",
+        "name": "Gihdeon Kohdua",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "luton-town-12",
+        "name": "Kahl Naysmith",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "mk-dons": {
+    "slug": "mk-dons",
+    "name": "MK Dons",
+    "shortName": "MK Dons",
+    "kits": {
+      "home": {
+        "shirt": "#FFFFFF",
+        "trim": "#C59B27",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#C59B27",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#111827",
+        "trim": "#C59B27",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 78,
+      "attack": 77,
+      "midfield": 76,
+      "defence": 80
+    },
+    "startingXI": [
+      {
+        "id": "mk-dons-7",
+        "name": "Wihll Dehnnis",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "mk-dons-2",
+        "name": "Charlee Gude",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mk-dons-4",
+        "name": "Mahrvin Ehkpiteta",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mk-dons-8",
+        "name": "Jak Sahnders",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "mk-dons-14",
+        "name": "Kurtis Nelsun",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 5,
+          "tackling": 8,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "mk-dons-1",
+        "name": "Ryahn Wihntle",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "mk-dons-5",
+        "name": "Ahlex Gilbie",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "mk-dons-9",
+        "name": "Ehlijah Kampbell",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mk-dons-3",
+        "name": "Aahron Kollins",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "mk-dons-6",
+        "name": "Sahm Nohmbe",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mk-dons-12",
+        "name": "Kallum Patersen",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 7.0
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "mk-dons-10",
+        "name": "Sahm Sihlvera",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "mk-dons-15",
+        "name": "Behn Wihles",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "mk-dons-11",
+        "name": "Daneel Crowlie",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mk-dons-17",
+        "name": "Danyl Barlasar",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mk-dons-13",
+        "name": "Kohen Brahmall",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "mk-dons-16",
+        "name": "Gehthin Johnes",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "mk-dons-19",
+        "name": "Ihbrahim Fuhllah",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "mansfield-town": {
+    "slug": "mansfield-town",
+    "name": "Mansfield Town",
+    "shortName": "Mansfield",
+    "kits": {
+      "home": {
+        "shirt": "#FBBF24",
+        "trim": "#1D4ED8",
+        "shorts": "#1D4ED8",
+        "socks": "#FBBF24"
+      },
+      "away": {
+        "shirt": "#1E3A8A",
+        "trim": "#FBBF24",
+        "shorts": "#1E3A8A",
+        "socks": "#1E3A8A"
+      },
+      "third": {
+        "shirt": "#1E3A8A",
+        "trim": "#FBBF24",
+        "shorts": "#1E3A8A",
+        "socks": "#1E3A8A"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 76,
+      "attack": 75,
+      "midfield": 74,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "mansfield-town-4",
+        "name": "Liahm Rohberts",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "mansfield-town-1",
+        "name": "Dehji Ohshilaja",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mansfield-town-2",
+        "name": "Ryahn Sweenie",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mansfield-town-10",
+        "name": "Ehlliott Hehwitt",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "mansfield-town-13",
+        "name": "Johrdan Boweree",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 5,
+          "tackling": 8,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "mansfield-town-3",
+        "name": "Lowis Ried",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "mansfield-town-5",
+        "name": "Nahthan Mohriah-Welsh",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "mansfield-town-7",
+        "name": "Johnathan Ruhssell",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "mansfield-town-6",
+        "name": "Mihchael Smihth",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "mansfield-town-11",
+        "name": "Rhys Oahtes",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mansfield-town-19",
+        "name": "Dahvid Mcgoldrik",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "mansfield-town-8",
+        "name": "Stefen Mklaughlin",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "mansfield-town-9",
+        "name": "Liahm Thompsun",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "mansfield-town-12",
+        "name": "Rehgan Hendrie",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "mansfield-town-17",
+        "name": "Lukas Ahkins",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "mansfield-town-14",
+        "name": "Geohrge Ahbbott",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "mansfield-town-16",
+        "name": "Geohrge Mahris",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "mansfield-town-22",
+        "name": "Luhke Boltun",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "notts-county": {
+    "slug": "notts-county",
+    "name": "Notts County",
+    "shortName": "Notts County",
+    "kits": {
+      "home": {
+        "shirt": "#111827",
+        "trim": "#FFFFFF",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "away": {
+        "shirt": "#2563EB",
+        "trim": "#FFFFFF",
+        "shorts": "#2563EB",
+        "socks": "#2563EB"
+      },
+      "third": {
+        "shirt": "#2563EB",
+        "trim": "#FFFFFF",
+        "shorts": "#2563EB",
+        "socks": "#2563EB"
+      },
+      "gk": "#F97316"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 70,
+      "midfield": 74,
+      "defence": 82
+    },
+    "startingXI": [
+      {
+        "id": "notts-county-1",
+        "name": "Jahmes Behlshaw",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "notts-county-2",
+        "name": "Jakob Bedeeu",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "notts-county-3",
+        "name": "Lukas Nehss",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "notts-county-4",
+        "name": "Jahmes Gihbbons",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "notts-county-15",
+        "name": "Rohd Mkdonald",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 5,
+          "tackling": 8,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "notts-county-5",
+        "name": "Roree Fihnneran",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "notts-county-6",
+        "name": "Nihcholas Tsarowlla",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "notts-county-8",
+        "name": "Ihshe Sahmuels-Smith",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "notts-county-7",
+        "name": "Luhka Smyth",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "notts-county-13",
+        "name": "Daneel Kahnu",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "notts-county-18",
+        "name": "Lea Ndlohvu",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "notts-county-9",
+        "name": "Kal Rohberts",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "notts-county-10",
+        "name": "Conaw Grahnt",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "notts-county-11",
+        "name": "Skott Robertsun",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "notts-county-14",
+        "name": "Olivor Cueper",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "notts-county-16",
+        "name": "Dahrius Lipsiuk",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "notts-county-12",
+        "name": "Jak Ehvans",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "notts-county-17",
+        "name": "Hihndolo Mustafa",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+ "oxford-united": {
+    "slug": "oxford-united",
+    "name": "Oxford United",
+    "shortName": "Oxford Utd",
+    "kits": {
+      "home": {
+        "shirt": "#F6D000",
+        "trim": "#002147",
+        "shorts": "#002147",
+        "socks": "#F6D000"
+      },
+      "away": {
+        "shirt": "#002147",
+        "trim": "#F6D000",
+        "shorts": "#002147",
+        "socks": "#002147"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#002147",
+        "shorts": "#FFFFFF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 82,
+      "attack": 80,
+      "midfield": 83,
+      "defence": 84
+    },
+    "startingXI": [
+      {
+        "id": "oxford-united-7",
+        "name": "Jaymie Kuming",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 3,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "oxford-united-6",
+        "name": "Brody Spencar",
+        "position": "DEF",
+        "number": 15,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "oxford-united-25",
+        "name": "Mikhal Helyk",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "oxford-united-1",
+        "name": "Kieron Broun",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "oxford-united-4",
+        "name": "Jak Kurrie",
+        "position": "DEF",
+        "number": 26,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 9,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "oxford-united-2",
+        "name": "Kamerun Branagan",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 9,
+          "tackling": 8,
+          "overall": 8.2
+        }
+      },
+      {
+        "id": "oxford-united-18",
+        "name": "Jamee Mkdonnell",
+        "position": "MID",
+        "number": 18,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 8,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "oxford-united-8",
+        "name": "Sireeki Dembele",
+        "position": "MID",
+        "number": 23,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 8,
+          "passing": 9,
+          "tackling": 6,
+          "overall": 8.0
+        }
+      },
+      {
+        "id": "oxford-united-9",
+        "name": "Tilor Woodgram",
+        "position": "MID",
+        "number": 11,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 9,
+          "tackling": 6,
+          "overall": 7.8
+        }
+      },
+      {
+        "id": "oxford-united-12",
+        "name": "Mo Mihssanga",
+        "position": "MID",
+        "number": 57,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "oxford-united-3",
+        "name": "Marc Haris",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 5,
+          "overall": 7.5
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "oxford-united-19",
+        "name": "Gatlin O'Donkaw",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": false,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "oxford-united-5",
+        "name": "Kye Androos",
+        "position": "MID",
+        "number": 4,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "oxford-united-14",
+        "name": "Louee Siblie",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "oxford-united-17",
+        "name": "Luhka Lynch",
+        "position": "MID",
+        "number": 32,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "oxford-united-15",
+        "name": "Aydomo Emaku",
+        "position": "MID",
+        "number": 10,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 5,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "oxford-united-10",
+        "name": "Pietr Kyoso",
+        "position": "DEF",
+        "number": 30,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "oxford-united-20",
+        "name": "Jeohn Jinwu",
+        "position": "MID",
+        "number": 7,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 5,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "peterborough-united": {
+    "slug": "peterborough-united",
+    "name": "Peterborough",
+    "shortName": "Peterborough",
+    "kits": {
+      "home": {
+        "shirt": "#1D4ED8",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#1D4ED8"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#38BDF8",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#111827",
+        "trim": "#38BDF8",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "gk": "#F97316"
+    },
+    "ratings": {
+      "overall": 74,
+      "attack": 68,
+      "midfield": 73,
+      "defence": 81
+    },
+    "startingXI": [
+      {
+        "id": "peterborough-united-1",
+        "name": "Ahlex Bahss",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "peterborough-united-4",
+        "name": "Karl Johnstun",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "peterborough-united-5",
+        "name": "Harlee Mihlls",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "peterborough-united-8",
+        "name": "Johsh Feenie",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "peterborough-united-12",
+        "name": "Lukca Mendonka",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "peterborough-united-3",
+        "name": "Bohlu Shohfowoke",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "peterborough-united-6",
+        "name": "Ehthan Wihlliams",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "peterborough-united-7",
+        "name": "Ohwura Ehdwards",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "peterborough-united-9",
+        "name": "Liahm Kellee",
+        "position": "MID",
+        "number": 11,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "peterborough-united-2",
+        "name": "Harree Leohnard",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "peterborough-united-21",
+        "name": "Dannie Ohrmerod",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "peterborough-united-10",
+        "name": "Harrie Ashfyld",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "peterborough-united-11",
+        "name": "Harrisen Johnes",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "peterborough-united-15",
+        "name": "Behn Wueds",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "peterborough-united-13",
+        "name": "Brahndon Khehla",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "peterborough-united-19",
+        "name": "Vehrnon Mahsara",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "peterborough-united-14",
+        "name": "Jahmes Dornellie",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "peterborough-united-22",
+        "name": "Chrihs Konn-Clarke",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "plymouth-argyle": {
+    "slug": "plymouth-argyle",
+    "name": "Plymouth Argyle",
+    "shortName": "Plymouth",
+    "kits": {
+      "home": {
+        "shirt": "#064E3B",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#064E3B"
+      },
+      "away": {
+        "shirt": "#FFFFFF",
+        "trim": "#064E3B",
+        "shorts": "#064E3B",
+        "socks": "#FFFFFF"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#064E3B",
+        "shorts": "#064E3B",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#F97316"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 74,
+      "midfield": 74,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "plymouth-argyle-1",
+        "name": "Murfy Cueper",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "plymouth-argyle-4",
+        "name": "Wehs Hahrding",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "plymouth-argyle-6",
+        "name": "Ahlex Mihtchell",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "plymouth-argyle-8",
+        "name": "Ahlex Hahrtridge",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "plymouth-argyle-10",
+        "name": "Juhlio Pleguesuelo",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "plymouth-argyle-2",
+        "name": "Harvee Whihte",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "plymouth-argyle-5",
+        "name": "Rohnan Kurtis",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "plymouth-argyle-9",
+        "name": "Tyrieq Bakinsun",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "plymouth-argyle-3",
+        "name": "Wihll Ehvans",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "plymouth-argyle-7",
+        "name": "Ahribim Pehpple",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "plymouth-argyle-18",
+        "name": "Kaleb Wahtts",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.2
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "plymouth-argyle-12",
+        "name": "Xavyr Ahmaechi",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "plymouth-argyle-13",
+        "name": "Olivar Iroa",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "plymouth-argyle-16",
+        "name": "Bradlie Ihbrahim",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "plymouth-argyle-14",
+        "name": "Jak Mackenzy",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "plymouth-argyle-15",
+        "name": "Mahlachi Boahteng",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "plymouth-argyle-11",
+        "name": "Mahthias Rohss",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "plymouth-argyle-23",
+        "name": "Tehgan Fihnn",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "reading": {
+    "slug": "reading",
+    "name": "Reading",
+    "shortName": "Reading",
+    "kits": {
+      "home": {
+        "shirt": "#1D4ED8",
+        "trim": "#FFFFFF",
+        "shorts": "#1D4ED8",
+        "socks": "#FFFFFF"
+      },
+      "away": {
+        "shirt": "#DC2626",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#DC2626"
+      },
+      "third": {
+        "shirt": "#DC2626",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#DC2626"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 79,
+      "attack": 77,
+      "midfield": 77,
+      "defence": 82
+    },
+    "startingXI": [
+      {
+        "id": "reading-2",
+        "name": "Joehl Kastro Pehreira",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "reading-3",
+        "name": "Uhdoka Mahlife",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "reading-4",
+        "name": "Paudy O'Connaw",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "reading-7",
+        "name": "Hahydon Rohberts",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "reading-9",
+        "name": "Behnn Wahrd",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "reading-1",
+        "name": "Lehwis Wihng",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "reading-5",
+        "name": "Kyreace Lisby",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 8.0
+        }
+      },
+      {
+        "id": "reading-6",
+        "name": "Andee Rihnomhota",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "reading-8",
+        "name": "Jak Mahrriott",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "reading-16",
+        "name": "Jamee Reihd",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "reading-19",
+        "name": "Jakob Brohwn",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "reading-10",
+        "name": "Johsh Stohkes",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "reading-11",
+        "name": "Paddie Lahne",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "reading-13",
+        "name": "Geohrge Earthee",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "reading-14",
+        "name": "Daneel Kyehrewaa",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "reading-20",
+        "name": "Charly Sahvage",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "reading-18",
+        "name": "Rahndell Wihlliams",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "reading-12",
+        "name": "Jereel Dohrsett",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "sheffield-wednesday": {
+    "slug": "sheffield-wednesday",
+    "name": "Sheffield Weds",
+    "shortName": "Sheff Weds",
+    "kits": {
+      "home": {
+        "shirt": "#1D4ED8",
+        "trim": "#FFFFFF",
+        "shorts": "#111827",
+        "socks": "#1D4ED8"
+      },
+      "away": {
+        "shirt": "#F59E0B",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#F59E0B"
+      },
+      "third": {
+        "shirt": "#F59E0B",
+        "trim": "#111827",
+        "shorts": "#111827",
+        "socks": "#F59E0B"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 76,
+      "attack": 74,
+      "midfield": 77,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "sheffield-wednesday-4",
+        "name": "Joe Lumlie",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "sheffield-wednesday-3",
+        "name": "Yahn Valerie",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "sheffield-wednesday-5",
+        "name": "Liahm Cueper",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "sheffield-wednesday-10",
+        "name": "Reace Jahmes",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "sheffield-wednesday-11",
+        "name": "Di'Shohn Behrnard",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 5,
+          "tackling": 8,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "sheffield-wednesday-1",
+        "name": "Barrie Bahnnan",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "sheffield-wednesday-2",
+        "name": "Kallum Slatteree",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "sheffield-wednesday-6",
+        "name": "Jahmal Lohwe",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.8
+        }
+      },
+      {
+        "id": "sheffield-wednesday-7",
+        "name": "Dahvis Keillaw-Dunn",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 9,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "sheffield-wednesday-14",
+        "name": "Masun Burstoa",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "sheffield-wednesday-25",
+        "name": "Ahli Al Hahmadi",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.5
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "sheffield-wednesday-15",
+        "name": "Louee Barree",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "sheffield-wednesday-8",
+        "name": "Billie Mihtchell",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "sheffield-wednesday-9",
+        "name": "Jahden Heskee",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "sheffield-wednesday-21",
+        "name": "Kyran Morrisun",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "sheffield-wednesday-13",
+        "name": "Harree Graie",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "sheffield-wednesday-20",
+        "name": "Johrdi Liohngola",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "sheffield-wednesday-12",
+        "name": "Sihl Swihnkels",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "stevenage": {
+    "slug": "stevenage",
+    "name": "Stevenage",
+    "shortName": "Stevenage",
+    "kits": {
+      "home": {
+        "shirt": "#DC2626",
+        "trim": "#FFFFFF",
+        "shorts": "#DC2626",
+        "socks": "#FFFFFF"
+      },
+      "away": {
+        "shirt": "#1E293B",
+        "trim": "#38BDF8",
+        "shorts": "#1E293B",
+        "socks": "#1E293B"
+      },
+      "third": {
+        "shirt": "#1E293B",
+        "trim": "#38BDF8",
+        "shorts": "#1E293B",
+        "socks": "#1E293B"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 73,
+      "attack": 70,
+      "midfield": 72,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "stevenage-5",
+        "name": "Tommee Sehtford",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "stevenage-2",
+        "name": "Terense Vancueten",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "stevenage-3",
+        "name": "Karl Pyrgianni",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "stevenage-7",
+        "name": "Sahxon Earlee",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "stevenage-9",
+        "name": "Luthor Wihldin",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "stevenage-1",
+        "name": "Daneel Fillips",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "stevenage-6",
+        "name": "Lowis Thompsen",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "stevenage-8",
+        "name": "Daneel Kehmp",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "stevenage-4",
+        "name": "Johsh Mahgennis",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 7,
+          "tackling": 4,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "stevenage-21",
+        "name": "Jamee Reihd",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "stevenage-25",
+        "name": "Tuhgra Tuhrhan",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "stevenage-10",
+        "name": "Olivar Sandersen",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "stevenage-12",
+        "name": "Foenix Pattersun",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "stevenage-15",
+        "name": "Mihchael Mehllon",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "stevenage-11",
+        "name": "Behnjamin Brohggio",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "stevenage-18",
+        "name": "Johrdan Rohberts",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "stevenage-16",
+        "name": "Mahtthew Smihth",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "stevenage-17",
+        "name": "Wahnya Markal-Madivadua",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "stockport-county": {
+    "slug": "stockport-county",
+    "name": "Stockport",
+    "shortName": "Stockport",
+    "kits": {
+      "home": {
+        "shirt": "#1E40AF",
+        "trim": "#FFFFFF",
+        "shorts": "#1E40AF",
+        "socks": "#FFFFFF"
+      },
+      "away": {
+        "shirt": "#FFFFFF",
+        "trim": "#1E40AF",
+        "shorts": "#1E40AF",
+        "socks": "#FFFFFF"
+      },
+      "third": {
+        "shirt": "#FFFFFF",
+        "trim": "#1E40AF",
+        "shorts": "#1E40AF",
+        "socks": "#FFFFFF"
+      },
+      "gk": "#F97316"
+    },
+    "ratings": {
+      "overall": 82,
+      "attack": 81,
+      "midfield": 82,
+      "defence": 84
+    },
+    "startingXI": [
+      {
+        "id": "stockport-county-4",
+        "name": "Olivor Whahtmuff",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 4,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 6.3
+        }
+      },
+      {
+        "id": "stockport-county-1",
+        "name": "Eohghan O'Konnell",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "stockport-county-7",
+        "name": "Ehthan Pye",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "stockport-county-10",
+        "name": "Kyrohn Gohrdon",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 5,
+          "passing": 7,
+          "tackling": 10,
+          "overall": 6.7
+        }
+      },
+      {
+        "id": "stockport-county-12",
+        "name": "Mamadow Johbe",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 5,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.3
+        }
+      },
+      {
+        "id": "stockport-county-3",
+        "name": "Olivor Norwued",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 9,
+          "tackling": 8,
+          "overall": 7.7
+        }
+      },
+      {
+        "id": "stockport-county-6",
+        "name": "Lehwis Bahte",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 10,
+          "tackling": 8,
+          "overall": 7.7
+        }
+      },
+      {
+        "id": "stockport-county-9",
+        "name": "Behn Ohsborn",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 9,
+          "tackling": 8,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "stockport-county-2",
+        "name": "Kyle Wuetton",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 8,
+          "tackling": 5,
+          "overall": 8.0
+        }
+      },
+      {
+        "id": "stockport-county-5",
+        "name": "Jak Diahmond",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 8,
+          "tackling": 5,
+          "overall": 7.7
+        }
+      },
+      {
+        "id": "stockport-county-8",
+        "name": "Harree Wued",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 10,
+          "passing": 8,
+          "tackling": 5,
+          "overall": 7.5
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "stockport-county-11",
+        "name": "Ryahn Glovar",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 8,
+          "tackling": 8,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "stockport-county-13",
+        "name": "Ehthan Ehnnis",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.3
+        }
+      },
+      {
+        "id": "stockport-county-15",
+        "name": "Benonie Andressen",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 6.7
+        }
+      },
+      {
+        "id": "stockport-county-16",
+        "name": "Jasen Ahdigun",
+        "position": "FWD",
+        "number": 24,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 8,
+          "passing": 8,
+          "tackling": 5,
+          "overall": 6.7
+        }
+      },
+      {
+        "id": "stockport-county-20",
+        "name": "Mihkael Mahndron",
+        "position": "FWD",
+        "number": 26,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 9,
+          "passing": 7,
+          "tackling": 5,
+          "overall": 6.7
+        }
+      },
+      {
+        "id": "stockport-county-14",
+        "name": "Johsh Coglee",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "stockport-county-17",
+        "name": "Lehwis Fiohrini",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.5
+        }
+      }
+    ]
+  },
+  "wigan-athletic": {
+    "slug": "wigan-athletic",
+    "name": "Wigan Athletic",
+    "shortName": "Wigan",
+    "kits": {
+      "home": {
+        "shirt": "#2563EB",
+        "trim": "#FFFFFF",
+        "shorts": "#FFFFFF",
+        "socks": "#2563EB"
+      },
+      "away": {
+        "shirt": "#111827",
+        "trim": "#EF4444",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "third": {
+        "shirt": "#111827",
+        "trim": "#EF4444",
+        "shorts": "#111827",
+        "socks": "#111827"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 72,
+      "midfield": 74,
+      "defence": 80
+    },
+    "startingXI": [
+      {
+        "id": "wigan-athletic-4",
+        "name": "Josef Whihtworth",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 5.8
+        }
+      },
+      {
+        "id": "wigan-athletic-2",
+        "name": "Jahmes Carraghar",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wigan-athletic-3",
+        "name": "Finlie Buhrns",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wigan-athletic-8",
+        "name": "John Mehllish",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "wigan-athletic-12",
+        "name": "Mohrgan Fohx",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "wigan-athletic-1",
+        "name": "Jehnsen Weihr",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "wigan-athletic-5",
+        "name": "Mahx Powar",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "wigan-athletic-6",
+        "name": "Bradlee Buhrrowes",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "wigan-athletic-13",
+        "name": "Skott Hohgan",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wigan-athletic-15",
+        "name": "Sonnee Pehrkins",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "wigan-athletic-18",
+        "name": "Chrihstian Saydie",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 8,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 6.5
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "wigan-athletic-10",
+        "name": "Connaw Bahrrett",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "wigan-athletic-7",
+        "name": "Reggee Wahlsh",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "wigan-athletic-11",
+        "name": "Charly Graie",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 7,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "wigan-athletic-9",
+        "name": "Frasor Murraie",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wigan-athletic-14",
+        "name": "Dahra Kostelloe",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wigan-athletic-21",
+        "name": "Ryahn Trehvitt",
+        "position": "MID",
+        "number": 21,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "wigan-athletic-22",
+        "name": "Akiel Hihggins",
+        "position": "MID",
+        "number": 23,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 6,
+          "tackling": 6,
+          "overall": 6.0
+        }
+      }
+    ]
+  },
+  "wycombe-wanderers": {
+    "slug": "wycombe-wanderers",
+    "name": "Wycombe",
+    "shortName": "Wycombe",
+    "kits": {
+      "home": {
+        "shirt": "#1E3A8A",
+        "trim": "#38BDF8",
+        "shorts": "#1E3A8A",
+        "socks": "#1E3A8A"
+      },
+      "away": {
+        "shirt": "#DC2626",
+        "trim": "#FFFFFF",
+        "shorts": "#DC2626",
+        "socks": "#DC2626"
+      },
+      "third": {
+        "shirt": "#DC2626",
+        "trim": "#FFFFFF",
+        "shorts": "#DC2626",
+        "socks": "#DC2626"
+      },
+      "gk": "#22C55E"
+    },
+    "ratings": {
+      "overall": 75,
+      "attack": 72,
+      "midfield": 75,
+      "defence": 78
+    },
+    "startingXI": [
+      {
+        "id": "wycombe-wanderers-4",
+        "name": "Conaw Hasard",
+        "position": "GK",
+        "number": 1,
+        "isStarter": true,
+        "stats": {
+          "pace": 5,
+          "shooting": 3,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "wycombe-wanderers-1",
+        "name": "Connaw Taylaw",
+        "position": "DEF",
+        "number": 2,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wycombe-wanderers-2",
+        "name": "Daneel Harvy",
+        "position": "DEF",
+        "number": 3,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 9,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wycombe-wanderers-9",
+        "name": "Jak Grimmor",
+        "position": "DEF",
+        "number": 4,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "wycombe-wanderers-11",
+        "name": "Ahnders Hahgelskjr",
+        "position": "DEF",
+        "number": 5,
+        "isStarter": true,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "wycombe-wanderers-3",
+        "name": "Frehd Ohnyedinma",
+        "position": "MID",
+        "number": 7,
+        "isStarter": true,
+        "stats": {
+          "pace": 8,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 7,
+          "overall": 7.5
+        }
+      },
+      {
+        "id": "wycombe-wanderers-5",
+        "name": "Johsh Skowen",
+        "position": "MID",
+        "number": 8,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.5
+        }
+      },
+      {
+        "id": "wycombe-wanderers-7",
+        "name": "Kaolan Boyd-Munse",
+        "position": "MID",
+        "number": 10,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "wycombe-wanderers-6",
+        "name": "Jahyden Waream",
+        "position": "FWD",
+        "number": 9,
+        "isStarter": true,
+        "stats": {
+          "pace": 9,
+          "shooting": 10,
+          "passing": 6,
+          "tackling": 4,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "wycombe-wanderers-21",
+        "name": "Ehmre Tesgel",
+        "position": "FWD",
+        "number": 12,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.5
+        }
+      },
+      {
+        "id": "wycombe-wanderers-23",
+        "name": "Dannee Ihngs",
+        "position": "FWD",
+        "number": 19,
+        "isStarter": true,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 5,
+          "tackling": 4,
+          "overall": 5.8
+        }
+      }
+    ],
+    "substitutes": [
+      {
+        "id": "wycombe-wanderers-10",
+        "name": "Ehwan Hendersun",
+        "position": "MID",
+        "number": 14,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 9,
+          "tackling": 7,
+          "overall": 7.2
+        }
+      },
+      {
+        "id": "wycombe-wanderers-8",
+        "name": "Aahron Morlee",
+        "position": "MID",
+        "number": 11,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 6,
+          "passing": 9,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "wycombe-wanderers-13",
+        "name": "Caulee Wudrow",
+        "position": "MID",
+        "number": 17,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 8,
+          "tackling": 6,
+          "overall": 7.0
+        }
+      },
+      {
+        "id": "wycombe-wanderers-15",
+        "name": "Mahlik Mohthersille",
+        "position": "MID",
+        "number": 18,
+        "isStarter": false,
+        "stats": {
+          "pace": 7,
+          "shooting": 7,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.8
+        }
+      },
+      {
+        "id": "wycombe-wanderers-16",
+        "name": "Sihlko Thohmas",
+        "position": "MID",
+        "number": 20,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 6,
+          "passing": 7,
+          "tackling": 6,
+          "overall": 6.2
+        }
+      },
+      {
+        "id": "wycombe-wanderers-12",
+        "name": "Stehve Cuek",
+        "position": "DEF",
+        "number": 6,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 4,
+          "passing": 6,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      },
+      {
+        "id": "wycombe-wanderers-14",
+        "name": "Dahn Casie",
+        "position": "DEF",
+        "number": 15,
+        "isStarter": false,
+        "stats": {
+          "pace": 6,
+          "shooting": 5,
+          "passing": 5,
+          "tackling": 8,
+          "overall": 6.0
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "fixtures": [
+    {
+      "id": "afc-wimbledon-vs-oxford-united-2026-12-19",
+      "competition": "League One",
+      "matchweek": 20,
+      "home": "afc-wimbledon",
+      "away": "oxford-united",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "venue": "The Cherry Red Records Stadium"
+    },
+    {
+      "id": "oxford-united-vs-plymouth-argyle-2026-12-26",
+      "competition": "League One",
+      "matchweek": 21,
+      "home": "oxford-united",
+      "away": "plymouth-argyle",
+      "kickoff": "2026-12-26T15:00:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "bromley-vs-oxford-united-2026-12-29",
+      "competition": "League One",
+      "matchweek": 22,
+      "home": "bromley",
+      "away": "oxford-united",
+      "kickoff": "2026-12-29T19:45:00+00:00",
+      "venue": "Copperjax Community Stadium"
+    },
+    {
+      "id": "leyton-orient-vs-oxford-united-2027-01-01",
+      "competition": "League One",
+      "matchweek": 23,
+      "home": "leyton-orient",
+      "away": "oxford-united",
+      "kickoff": "2027-01-01T15:00:00+00:00",
+      "venue": "The BetWright Stadium"
+    },
+    {
+      "id": "oxford-united-vs-afc-wimbledon-2027-01-09",
+      "competition": "League One",
+      "matchweek": 24,
+      "home": "oxford-united",
+      "away": "afc-wimbledon",
+      "kickoff": "2027-01-09T12:30:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "oxford-united-vs-mansfield-town-2027-01-16",
+      "competition": "League One",
+      "matchweek": 25,
+      "home": "oxford-united",
+      "away": "mansfield-town",
+      "kickoff": "2027-01-16T15:00:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "wigan-athletic-vs-oxford-united-2027-01-20",
+      "competition": "League One",
+      "matchweek": 26,
+      "home": "wigan-athletic",
+      "away": "oxford-united",
+      "kickoff": "2027-01-20T20:00:00+00:00",
+      "venue": "The Brick Community Stadium"
+    },
+    {
+      "id": "bradford-city-vs-oxford-united-2027-01-23",
+      "competition": "League One",
+      "matchweek": 27,
+      "home": "bradford-city",
+      "away": "oxford-united",
+      "kickoff": "2027-01-23T15:00:00+00:00",
+      "venue": "Mbanq Valley Parade"
+    },
+    {
+      "id": "oxford-united-vs-barnsley-2027-01-30",
+      "competition": "League One",
+      "matchweek": 28,
+      "home": "oxford-united",
+      "away": "barnsley",
+      "kickoff": "2027-01-30T15:00:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "reading-vs-oxford-united-2027-02-06",
+      "competition": "League One",
+      "matchweek": 29,
+      "home": "reading",
+      "away": "oxford-united",
+      "kickoff": "2027-02-06T12:30:00+00:00",
+      "venue": "Select Car Leasing Stadium"
+    },
+    {
+      "id": "oxford-united-vs-huddersfield-town-2027-02-09",
+      "competition": "League One",
+      "matchweek": 30,
+      "home": "oxford-united",
+      "away": "huddersfield-town",
+      "kickoff": "2027-02-09T19:45:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "oxford-united-vs-leicester-city-2027-02-13",
+      "competition": "League One",
+      "matchweek": 31,
+      "home": "oxford-united",
+      "away": "leicester-city",
+      "kickoff": "2027-02-13T15:00:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "burton-albion-vs-oxford-united-2027-02-20",
+      "competition": "League One",
+      "matchweek": 32,
+      "home": "burton-albion",
+      "away": "oxford-united",
+      "kickoff": "2027-02-20T15:00:00+00:00",
+      "venue": "Pirelli Stadium"
+    },
+    {
+      "id": "oxford-united-vs-luton-town-2027-02-27",
+      "competition": "League One",
+      "matchweek": 33,
+      "home": "oxford-united",
+      "away": "luton-town",
+      "kickoff": "2027-02-27T12:30:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "mk-dons-vs-oxford-united-2027-03-06",
+      "competition": "League One",
+      "matchweek": 34,
+      "home": "mk-dons",
+      "away": "oxford-united",
+      "kickoff": "2027-03-06T15:00:00+00:00",
+      "venue": "Stadium MK"
+    },
+    {
+      "id": "oxford-united-vs-stevenage-2027-03-13",
+      "competition": "League One",
+      "matchweek": 35,
+      "home": "oxford-united",
+      "away": "stevenage",
+      "kickoff": "2027-03-13T15:00:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "wycombe-wanderers-vs-oxford-united-2027-03-20",
+      "competition": "League One",
+      "matchweek": 36,
+      "home": "wycombe-wanderers",
+      "away": "oxford-united",
+      "kickoff": "2027-03-20T15:00:00+00:00",
+      "venue": "Adams Park"
+    },
+    {
+      "id": "oxford-united-vs-leyton-orient-2027-03-26",
+      "competition": "League One",
+      "matchweek": 37,
+      "home": "oxford-united",
+      "away": "leyton-orient",
+      "kickoff": "2027-03-26T15:00:00+00:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "blackpool-vs-oxford-united-2027-03-29",
+      "competition": "League One",
+      "matchweek": 38,
+      "home": "blackpool",
+      "away": "oxford-united",
+      "kickoff": "2027-03-29T15:00:00+01:00",
+      "venue": "Bloomfield Road Stadium"
+    },
+    {
+      "id": "oxford-united-vs-bromley-2027-04-03",
+      "competition": "League One",
+      "matchweek": 39,
+      "home": "oxford-united",
+      "away": "bromley",
+      "kickoff": "2027-04-03T15:00:00+01:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "plymouth-argyle-vs-oxford-united-2027-04-10",
+      "competition": "League One",
+      "matchweek": 40,
+      "home": "plymouth-argyle",
+      "away": "oxford-united",
+      "kickoff": "2027-04-10T15:00:00+01:00",
+      "venue": "Home Park"
+    },
+    {
+      "id": "oxford-united-vs-doncaster-rovers-2027-04-13",
+      "competition": "League One",
+      "matchweek": 41,
+      "home": "oxford-united",
+      "away": "doncaster-rovers",
+      "kickoff": "2027-04-13T19:45:00+01:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "cambridge-united-vs-oxford-united-2027-04-17",
+      "competition": "League One",
+      "matchweek": 42,
+      "home": "cambridge-united",
+      "away": "oxford-united",
+      "kickoff": "2027-04-17T15:00:00+01:00",
+      "venue": "Cledara Abbey Stadium"
+    },
+    {
+      "id": "oxford-united-vs-notts-county-2027-04-24",
+      "competition": "League One",
+      "matchweek": 43,
+      "home": "oxford-united",
+      "away": "notts-county",
+      "kickoff": "2027-04-24T15:00:00+01:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "stockport-county-vs-oxford-united-2027-04-27",
+      "competition": "League One",
+      "matchweek": 44,
+      "home": "stockport-county",
+      "away": "oxford-united",
+      "kickoff": "2027-04-27T19:45:00+01:00",
+      "venue": "Edgeley Park"
+    },
+    {
+      "id": "oxford-united-vs-peterborough-united-2027-05-01",
+      "competition": "League One",
+      "matchweek": 45,
+      "home": "oxford-united",
+      "away": "peterborough-united",
+      "kickoff": "2027-05-01T15:00:00+01:00",
+      "venue": "The Kassam Stadium"
+    },
+    {
+      "id": "sheffield-wednesday-vs-oxford-united-2027-05-08",
+      "competition": "League One",
+      "matchweek": 46,
+      "home": "sheffield-wednesday",
+      "away": "oxford-united",
+      "kickoff": "2027-05-08T12:30:00+01:00",
+      "venue": "Hillsborough Stadium"
+    }
+  ]
+}
