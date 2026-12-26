@@ -10,15 +10,15 @@ import { ArcadeButton } from './ui'
 export function Modal({ title, children, wide = false }: { title: string; children: ReactNode; wide?: boolean }) {
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto overscroll-contain bg-black/80 p-3 sm:items-center sm:p-6"
+      className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto overscroll-contain bg-black/80 p-3 sm:p-6 [@media(max-height:520px)]:p-2"
       role="dialog"
       aria-modal="true"
       aria-label={title}
     >
       <div
-        className={`w-full ${wide ? 'max-w-4xl' : 'max-w-lg'} border-2 border-yellow-400 bg-[#002147] p-5 shadow-[8px_8px_0_0_#000]`}
+        className={`my-auto w-full ${wide ? 'max-w-4xl' : 'max-w-lg'} border-2 border-yellow-400 bg-[#002147] p-5 shadow-[8px_8px_0_0_#000] [@media(max-height:520px)]:max-w-3xl [@media(max-height:520px)]:p-3`}
       >
-        <h2 className="mb-3 text-4xl leading-none text-yellow-400">{title}</h2>
+        <h2 className="mb-3 text-4xl leading-none text-yellow-400 [@media(max-height:520px)]:mb-2 [@media(max-height:520px)]:text-2xl">{title}</h2>
         {children}
       </div>
     </div>
@@ -69,8 +69,8 @@ function scorers(log: MatchLogEvent[], side: 0 | 1): string[] {
 function ScoreLine({ match }: { match: Match }) {
   const [h, a] = match.teams
   return (
-    <div className="mb-4 text-center">
-      <p className="text-5xl leading-none text-white sm:text-6xl" style={{ fontFamily: 'var(--font-bebas), sans-serif' }}>
+    <div className="mb-4 text-center [@media(max-height:520px)]:mb-2">
+      <p className="text-5xl leading-none text-white sm:text-6xl [@media(max-height:520px)]:text-3xl" style={{ fontFamily: 'var(--font-bebas), sans-serif' }}>
         {h.data.shortName} <span className="text-yellow-400">{h.stats.goals}</span> - <span className="text-yellow-400">{a.stats.goals}</span> {a.data.shortName}
       </p>
     </div>

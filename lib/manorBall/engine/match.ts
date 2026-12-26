@@ -172,6 +172,9 @@ export class Match {
   private celebratePoint = { x: CX, y: CY }
   private switchT = 0
 
+  /** Fixed for the whole match: the human side attacks screen-up in the first half and screen-down in the second. */
+  private readonly orientation: 1 | -1
+
   /** Camera origin along the pitch length (the screen shows VIEW_H of it). */
   camX = CX - VIEW_H / 2
   /** Camera origin across the pitch width (the screen shows VIEW_W of it). */
@@ -196,6 +199,7 @@ export class Match {
     this.rng = mulberry32(seed)
     this.humanSide = setup.controlledSide
     this.teams = [createTeam(setup.home, 0, 1), createTeam(setup.away, 1, -1)]
+    this.orientation = this.teams[this.humanSide].attackDir
     this.ball = createBall()
     this.allAthletes = [...this.teams[0].athletes, ...this.teams[1].athletes]
     this.refreshPitch()
@@ -218,9 +222,9 @@ export class Match {
     return goalFor(this.teams[side].attackDir)
   }
 
-  /** Which way the human side attacks along the pitch length; the view is oriented so this is screen-up. */
+  /** Orients the view: screen-up is the direction the human side attacks in the first half. The teams swap ends at half-time. */
   get viewDir(): 1 | -1 {
-    return this.teams[this.humanSide].attackDir
+    return this.orientation
   }
 
   /** Screen-space input (right / down are positive) converted to a pitch-space movement vector. */
