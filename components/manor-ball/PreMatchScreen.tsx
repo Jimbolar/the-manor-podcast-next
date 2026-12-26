@@ -121,7 +121,11 @@ export default function PreMatchScreen({ fixture, ours, theirs, oursIsHome, onBa
               <select
                 value={maxSubs}
                 onChange={(e) => setMaxSubs(Number(e.target.value))}
-                className="min-h-11 border-2 border-yellow-400 bg-black px-2 text-yellow-400 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="min-h-11 appearance-none border-2 border-yellow-400 bg-black bg-[length:0.75rem] bg-[right_0.75rem_center] bg-no-repeat py-1 pl-3 pr-9 text-yellow-400 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
+                style={{
+                  backgroundImage:
+                    "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23facc15' stroke-width='2'/%3E%3C/svg%3E\")",
+                }}
               >
                 {SUB_OPTIONS.map((n) => (
                   <option key={n} value={n}>{n}</option>

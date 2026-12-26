@@ -3,15 +3,22 @@ Live URL: https://themanorpodcast.co.uk/
 
 ## Summary of technologies used
 
-- **Next.js 16** — React framework with App Router
-- **React 19** — UI library
-- **TypeScript** — type-safe JavaScript
-- **Tailwind CSS v4** — utility-first CSS framework
-- **Sanity v5** — headless CMS for content management
-- **Sanity Studio** — embedded CMS editor available at `/studio`
-- **next-sanity** — Sanity integration for Next.js
-- **@portabletext/react** — renders Sanity rich text content
-- **Netlify** — hosting and deployment (with `@netlify/plugin-nextjs`)
+**Site**
+
+- **Next.js 16** (App Router) and **React 19**
+- **TypeScript** (strict)
+- **Tailwind CSS v4**
+- **Sanity** headless CMS (via `next-sanity`) for blog content, with Studio embedded at `/studio`
+- **Netlify** for hosting and deployment
+
+**Manor Ball** (the game at `/manor-ball`)
+
+- **HTML Canvas 2D** for rendering, with no game engine or sprite assets. Sprites, pitch, crowd and the bitmap font are all drawn in code
+- **Custom TypeScript engine** in `lib/manorBall/engine`: fixed-timestep simulation, ball physics, AI, set pieces and replays
+- **Web Audio API** for synthesised sound effects, so there are no audio files
+- **React** for menus, tactics and overlays around the canvas, with `localStorage` for saved results and settings
+- **JSON data** for the Oxford United fixtures and League One squads and ratings
+- **tsx** to run a headless match simulation as a test
 
 ---
 
@@ -19,7 +26,7 @@ Live URL: https://themanorpodcast.co.uk/
 
 ### Prerequisites
 
-- Node.js v18 or higher
+- Node.js v20.9 or higher
 
 ### Install dependencies
 
@@ -51,26 +58,38 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ## Project structure
 
 ```
-app/              # Next.js App Router pages
-  blog/           # Blog listing and individual post pages
-  studio/         # Embedded Sanity Studio (at /studio)
+app/              # Next.js App Router pages (blog, manor-cup, manor-ball, studio)
 components/       # Shared UI components
-sanity/
-  schemaTypes/    # Sanity content schemas
-  lib/            # Sanity client, queries, and helpers
+  manor-ball/     # Game screens: landing, pre-match, match, tactics, touch controls
+lib/manorBall/    # Game logic and data helpers (fixtures, kits, formations, storage)
+  engine/         # Simulation, AI, physics, input, rendering and audio
+data/manor-ball/  # Fixtures and team data (JSON)
+scripts/          # Utility scripts, including the Manor Ball simulation test
+sanity/           # Sanity schemas, client and queries
 public/images/    # Static assets
+```
+
+---
+
+## Manor Ball
+
+A retro, pixel-art arcade football game at `/manor-ball`. You always play as Oxford United against their fixtures, with a top-down, vertical-scrolling pitch in the style of Sensible Soccer. It supports keyboard and touch controls, and is best played in landscape on a phone.
+
+- **Fixtures and teams:** `data/manor-ball/fixtures.json` lists the Oxford fixtures, and `league-one-teams-v2.json` holds each club's kits, ratings and squads. Edit these to change the schedule or the strength of teams.
+- **Tuning:** pitch size, view size and `GAME_SPEED` live in `lib/manorBall/engine/constants.ts`.
+- **Saved data:** results and settings (controls, mute) are kept in the browser's `localStorage`, so there are no accounts or database.
+- **Simulation test:** run a batch of AI-vs-AI matches headlessly, which checks the engine's invariants and prints match statistics.
+
+```bash
+npm run test:manor-ball      # 12 matches by default
+npm run test:manor-ball 100  # or choose how many
 ```
 
 ---
 
 ## Content management
 
-Content is managed via Sanity Studio:
-
-- **Locally:** [http://localhost:3000/studio](http://localhost:3000/studio)
-- **In production:** [https://themanorpodcast.co.uk/studio](https://themanorpodcast.co.uk/studio)
-
-Access requires a Sanity account with membership of the project. To invite editors, go to [sanity.io/manage](https://www.sanity.io/manage) → your project → **Members**.
+Blog content is managed in Sanity Studio, embedded at `/studio`. Access requires a Sanity account with membership of the project, which is managed at [sanity.io/manage](https://www.sanity.io/manage).
 
 ---
 
