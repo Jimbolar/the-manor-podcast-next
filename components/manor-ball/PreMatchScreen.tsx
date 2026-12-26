@@ -70,7 +70,7 @@ export default function PreMatchScreen({ fixture, ours, theirs, oursIsHome, onBa
   const awayName = oursIsHome ? theirs.name : ours.name
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-8">
+    <div className="mx-auto max-w-7xl px-4 py-8">
       <p className="mb-1 text-xs font-bold uppercase tracking-[0.3em] text-yellow-400">Pre-match</p>
       <h1 className="mb-1 leading-none text-yellow-400" style={{ fontSize: 'clamp(2.5rem, 7vw, 4.5rem)' }}>
         {homeName} vs {awayName}
@@ -79,7 +79,7 @@ export default function PreMatchScreen({ fixture, ours, theirs, oursIsHome, onBa
         {fixture.competition}, {formatKickoff(fixture.kickoff)} at {fixture.venue}
       </p>
 
-      <div className="mb-6 grid gap-4 md:grid-cols-[1.4fr_1fr]">
+      <div className="mb-6 grid gap-4 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
         <Panel className="p-4">
           <TacticsBoard
             mode="pre"

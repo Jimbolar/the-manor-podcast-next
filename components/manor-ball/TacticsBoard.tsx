@@ -93,8 +93,8 @@ export default function TacticsBoard({
         : `Select a player on the pitch, then a substitute to bring on. ${subsLeft ?? 0} substitution${subsLeft === 1 ? '' : 's'} left.`
 
   return (
-    <div className="grid gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
-      <div>
+    <div className="grid gap-5 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:items-stretch">
+      <div className="flex flex-col">
         <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label="Formation">
           {FORMATION_NAMES.map((name) => (
             <button
@@ -115,7 +115,7 @@ export default function TacticsBoard({
         </div>
 
         <div
-          className="relative mx-auto aspect-[3/4] w-full max-w-lg overflow-hidden border-2 border-yellow-400"
+          className="relative mx-auto aspect-[3/4] w-full max-w-lg overflow-hidden border-2 border-yellow-400 lg:mx-0 lg:aspect-auto lg:min-h-[34rem] lg:max-w-none lg:flex-1"
           style={{
             backgroundColor: '#2a8234',
             backgroundImage: 'repeating-linear-gradient(0deg, rgba(0,0,0,0.12) 0 12.5%, transparent 12.5% 25%)',
@@ -197,7 +197,7 @@ export default function TacticsBoard({
           {bench.length === 0 ? (
             <p className="text-sm text-gray-300">No substitutes.</p>
           ) : (
-            <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <ul className="flex flex-col gap-2">
               {bench.map((p) => (
                 <li key={p.id}>
                   <button
@@ -217,8 +217,8 @@ export default function TacticsBoard({
                     >
                       {p.number}
                     </span>
-                    <span className="min-w-0 flex-1 truncate font-bold uppercase text-white">{p.name}</span>
-                    <span className="text-xs text-gray-300">
+                    <span className="min-w-0 flex-1 break-words font-bold uppercase leading-tight text-white">{surname(p.name)}</span>
+                    <span className="shrink-0 text-xs text-gray-300">
                       {p.unavailable ? p.unavailable.toUpperCase() : `${POS_LABEL[p.position]} ${p.stats.overall.toFixed(1)}`}
                     </span>
                   </button>

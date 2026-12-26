@@ -39,6 +39,32 @@ interface Props {
 
 type View = 'summary' | 'tactics' | 'subs'
 
+/** Best effort: fullscreen and a landscape lock where the browser allows it (Android Chrome). Ignored elsewhere. */
+function enterLandscapeFullscreen() {
+  try {
+    const el = document.documentElement
+    if (!el.requestFullscreen || document.fullscreenElement) return
+    el.requestFullscreen()
+      .then(() => (screen.orientation as unknown as { lock?: (o: string) => Promise<void> }).lock?.('landscape'))
+      .catch(() => {})
+  } catch {}
+}
+
+function leaveFullscreen() {
+  try {
+    if (document.fullscreenElement) void document.exitFullscreen().catch(() => {})
+    screen.orientation?.unlock?.()
+  } catch {}
+}
+
+// Handheld in landscape: the pitch fills the screen and the controls sit on top of it.
+const TOUCH_WRAP =
+  'portrait:max-w-[min(100%,calc(100svh_-_15rem))] landscape:fixed landscape:inset-0 landscape:z-30 landscape:flex landscape:max-w-none landscape:items-center landscape:justify-center landscape:bg-black'
+const TOUCH_BAR = 'landscape:absolute landscape:inset-x-2 landscape:top-2 landscape:z-20 landscape:mb-0 landscape:items-start'
+const TOUCH_GROUP = 'landscape:flex-col landscape:items-start'
+const TOUCH_BOX = 'landscape:size-[100svh] landscape:max-w-full landscape:shrink-0 landscape:border-0 landscape:shadow-none'
+const SMALL_BTN = '!min-h-10 !px-3 !text-xs landscape:!min-h-8 landscape:!px-2 landscape:!text-[10px]'
+
 export default function MatchScreen({ fixture, setup, config, scheme, initialMuted, onExit }: Props) {
   const [match] = useState(() => {
     const m = new Match(setup, config)
@@ -87,6 +113,7 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
   }, [match])
 
   useEffect(() => () => audio.dispose(), [audio])
+  useEffect(() => leaveFullscreen, [])
 
   useEffect(() => {
     wrapRef.current?.scrollIntoView({ block: 'start' })
@@ -141,10 +168,12 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
   const start = () => {
     audio.unlock()
     audio.startCrowd()
+    if (touch) enterLandscapeFullscreen()
     match.begin()
   }
 
   const exit = () => {
+    leaveFullscreen()
     onExit()
   }
 
@@ -157,45 +186,49 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
   return (
     <div className="mx-auto w-full max-w-[1200px] px-2 py-4 sm:px-4" ref={wrapRef}>
       <div
-        className={`mx-auto w-full ${
-          touch
-            ? 'max-w-[min(100%,calc(100svh_-_5rem))] portrait:max-w-[min(100%,calc(100svh_-_15rem))]'
-            : 'max-w-[min(100%,calc(100svh_-_5rem))]'
-        }`}
+        className={`mx-auto w-full max-w-[min(100%,calc(100svh_-_5rem))] ${touch ? TOUCH_WRAP : ''}`}
       >
-        <div className="mb-2 flex flex-wrap items-center gap-2">
-          <ArcadeButton
-            variant="ghost"
-            className="!min-h-10 !px-3 !text-xs"
-            disabled={!(match.live || match.dead || match.paused)}
-            onClick={click(() => match.setPaused(!match.paused))}
-          >
-            {match.paused ? 'Resume' : 'Pause'}
-          </ArcadeButton>
-          <ArcadeButton
-            variant="ghost"
-            className="!min-h-10 !px-3 !text-xs"
-            disabled={!(match.live || match.phase === 'SET_PIECE' || match.phase === 'KICK_OFF') || match.paused || match.subsLeft(match.humanSide) <= 0}
-            onClick={click(() => {
-              match.openSubs()
-              setView('subs')
-            })}
-          >
-            Subs ({match.subsLeft(match.humanSide)})
-          </ArcadeButton>
-          <ArcadeButton variant="ghost" className="!min-h-10 !px-3 !text-xs" aria-pressed={muted} onClick={click(toggleMute)}>
-            {muted ? 'Sound off' : 'Sound on'}
-          </ArcadeButton>
-          <ArcadeButton variant="ghost" className="!min-h-10 !px-3 !text-xs" aria-pressed={touch} onClick={click(() => setTouch(!touch))}>
-            Touch controls: {touch ? 'on' : 'off'}
-          </ArcadeButton>
-          <span className="flex-1" />
-          <ArcadeButton variant="danger" className="!min-h-10 !px-3 !text-xs" onClick={click(() => match.setPaused(true))} disabled={match.paused || !playing || phase === 'REPLAY'}>
-            Quit
-          </ArcadeButton>
+        {touch && (
+          <p className="mb-2 hidden items-center justify-center gap-2 border-2 border-yellow-400 bg-[#002147] px-3 py-2 text-center text-xs font-bold uppercase tracking-wider text-yellow-300 portrait:flex">
+            <span aria-hidden>&#8635;</span> Rotate your phone to landscape for the best view
+          </p>
+        )}
+        <div className={`mb-2 flex items-start justify-between gap-2 ${touch ? TOUCH_BAR : ''}`}>
+          <div className={`flex flex-wrap items-center gap-2 ${touch ? TOUCH_GROUP : ''}`}>
+            <ArcadeButton
+              variant="ghost"
+              className={SMALL_BTN}
+              disabled={!(match.live || match.dead || match.paused)}
+              onClick={click(() => match.setPaused(!match.paused))}
+            >
+              {match.paused ? 'Resume' : 'Pause'}
+            </ArcadeButton>
+            <ArcadeButton
+              variant="ghost"
+              className={SMALL_BTN}
+              disabled={!(match.live || match.phase === 'SET_PIECE' || match.phase === 'KICK_OFF') || match.paused || match.subsLeft(match.humanSide) <= 0}
+              onClick={click(() => {
+                match.openSubs()
+                setView('subs')
+              })}
+            >
+              Subs ({match.subsLeft(match.humanSide)})
+            </ArcadeButton>
+            <ArcadeButton variant="ghost" className={SMALL_BTN} aria-pressed={muted} onClick={click(toggleMute)}>
+              {muted ? 'Sound off' : 'Sound on'}
+            </ArcadeButton>
+          </div>
+          <div className={`flex flex-wrap items-center justify-end gap-2 ${touch ? 'landscape:flex-col landscape:items-end' : ''}`}>
+            <ArcadeButton variant="ghost" className={SMALL_BTN} aria-pressed={touch} onClick={click(() => setTouch(!touch))}>
+              Touch controls: {touch ? 'on' : 'off'}
+            </ArcadeButton>
+            <ArcadeButton variant="danger" className={SMALL_BTN} onClick={click(() => match.setPaused(true))} disabled={match.paused || !playing || phase === 'REPLAY'}>
+              Quit
+            </ArcadeButton>
+          </div>
         </div>
 
-        <div className="relative border-2 border-yellow-400 bg-black shadow-[6px_6px_0_0_#000]">
+        <div className={`relative border-2 border-yellow-400 bg-black shadow-[6px_6px_0_0_#000] ${touch ? TOUCH_BOX : ''}`}>
           <canvas
             ref={canvasRef}
             width={VIEW_W}
@@ -213,7 +246,7 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
           {touch && <TouchControls input={match.input} />}
         </div>
 
-        <p className="mt-2 text-xs text-gray-400">{keys.list.join('  ·  ')}</p>
+        <p className={`mt-2 text-xs text-gray-400 ${touch ? 'landscape:hidden' : ''}`}>{keys.list.join('  ·  ')}</p>
         <p className="sr-only" aria-live="polite">{liveText}</p>
       </div>
 

@@ -17,11 +17,11 @@ export default function Header() {
           priority
         />
       </div>
-      <nav className="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm uppercase tracking-widest">
+      <nav className="max-w-5xl mx-auto px-2 py-3 flex flex-nowrap items-center justify-center gap-x-3 whitespace-nowrap text-[11px] uppercase tracking-wide sm:px-4 sm:gap-x-8 sm:text-sm sm:tracking-widest">
         <Link href="/" className="text-gray-300 hover:text-yellow-400 transition-colors">Home</Link>
         <Link href="/blog" className="text-gray-300 hover:text-yellow-400 transition-colors">Blog</Link>
         <Link href="/manor-cup" className="text-gray-300 hover:text-yellow-400 transition-colors">The Manor Cup</Link>
-        <Link href="/manor-ball" className="text-gray-300 hover:text-yellow-400 transition-colors">Manor Ball</Link>
+        <Link href="/manor-ball" className="text-gray-300 hover:text-yellow-400 transition-colors">Game</Link>
         <a href="https://open.spotify.com/show/4sHlCqZdGmDPA83giKkNSt" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-yellow-400 transition-colors">Listen</a>
       </nav>
     </header>
