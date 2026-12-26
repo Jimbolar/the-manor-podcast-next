@@ -43,7 +43,7 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
         >
           Manor Ball
         </h1>
-        <p className="text-lg uppercase tracking-widest text-white">Fast. Unpredictable. Slightly ridiculous.</p>
+        <p className="text-lg uppercase tracking-widest text-white">Retro OUFC Pixel Fun</p>
       </section>
 
       <div className="mb-10 grid gap-6 lg:grid-cols-2">

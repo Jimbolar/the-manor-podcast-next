@@ -2,6 +2,31 @@ import type { SfxName } from './match'
 
 type AudioCtor = typeof AudioContext
 
+/** A 0.1s silent WAV. Looping it in an <audio> element moves iOS onto the playback channel so the ringer switch no longer mutes WebAudio. */
+function silentWavUrl(): string {
+  const n = 800
+  const buf = new ArrayBuffer(44 + n)
+  const v = new DataView(buf)
+  const str = (o: number, s: string) => {
+    for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i))
+  }
+  str(0, 'RIFF')
+  v.setUint32(4, 36 + n, true)
+  str(8, 'WAVE')
+  str(12, 'fmt ')
+  v.setUint32(16, 16, true)
+  v.setUint16(20, 1, true)
+  v.setUint16(22, 1, true)
+  v.setUint32(24, 8000, true)
+  v.setUint32(28, 8000, true)
+  v.setUint16(32, 1, true)
+  v.setUint16(34, 8, true)
+  str(36, 'data')
+  v.setUint32(40, n, true)
+  for (let i = 0; i < n; i++) v.setUint8(44 + i, 128)
+  return URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }))
+}
+
 /**
  * Tiny WebAudio synth: every sound is generated, so there are no audio assets
  * to load or license. Nothing is created until the first user gesture.
@@ -12,12 +37,35 @@ export class GameAudio {
   private noise: AudioBuffer | null = null
   private crowd: { src: AudioBufferSourceNode; gain: GainNode } | null = null
   private muted: boolean
+  private keepAlive: HTMLAudioElement | null = null
+  private keepAliveUrl: string | null = null
 
   constructor(muted = false) {
     this.muted = muted
   }
 
-  /** Must be called from a user gesture (click, key, touch). */
+  /** iOS only: make web audio ignore the ringer switch. */
+  private primeSession() {
+    if (typeof navigator === 'undefined') return
+    const nav = navigator as Navigator & { audioSession?: { type: string } }
+    if (nav.audioSession) {
+      try {
+        nav.audioSession.type = 'playback'
+      } catch {}
+      return
+    }
+    if (this.keepAlive || !/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent) || !('ontouchend' in document)) return
+    try {
+      this.keepAliveUrl = silentWavUrl()
+      const el = new Audio(this.keepAliveUrl)
+      el.loop = true
+      el.setAttribute('playsinline', '')
+      this.keepAlive = el
+      void el.play().catch(() => {})
+    } catch {}
+  }
+
+  /** Must be called from a user gesture (click, key, touch). Safe to call repeatedly. */
   unlock() {
     if (!this.ctx) {
       const Ctor: AudioCtor | undefined =
@@ -25,6 +73,7 @@ export class GameAudio {
           ? (window.AudioContext ?? (window as unknown as { webkitAudioContext?: AudioCtor }).webkitAudioContext)
           : undefined
       if (!Ctor) return
+      this.primeSession()
       this.ctx = new Ctor()
       this.master = this.ctx.createGain()
       this.master.gain.value = this.muted ? 0 : 0.5
@@ -33,8 +82,15 @@ export class GameAudio {
       this.noise = this.ctx.createBuffer(1, len, this.ctx.sampleRate)
       const d = this.noise.getChannelData(0)
       for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1
+      // Playing an empty buffer inside the gesture is what unlocks audio on iOS.
+      const blip = this.ctx.createBufferSource()
+      blip.buffer = this.ctx.createBuffer(1, 1, 22050)
+      blip.connect(this.ctx.destination)
+      blip.start(0)
     }
-    if (this.ctx.state === 'suspended') void this.ctx.resume()
+    // 'suspended', and iOS's 'interrupted' after a call or tab switch, both need a resume.
+    if (this.ctx.state !== 'running') void this.ctx.resume().catch(() => {})
+    if (this.keepAlive?.paused) void this.keepAlive.play().catch(() => {})
   }
 
   setMuted(muted: boolean) {
@@ -78,6 +134,10 @@ export class GameAudio {
   play(name: SfxName) {
     const ctx = this.ctx
     if (!ctx || !this.master || this.muted) return
+    if (ctx.state !== 'running') {
+      void ctx.resume().catch(() => {})
+      return
+    }
     const t = ctx.currentTime
     switch (name) {
       case 'kick':
@@ -180,6 +240,14 @@ export class GameAudio {
 
   dispose() {
     this.stopCrowd()
+    if (this.keepAlive) {
+      this.keepAlive.pause()
+      this.keepAlive = null
+    }
+    if (this.keepAliveUrl) {
+      URL.revokeObjectURL(this.keepAliveUrl)
+      this.keepAliveUrl = null
+    }
     if (this.ctx) void this.ctx.close()
     this.ctx = null
     this.master = null

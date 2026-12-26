@@ -2,7 +2,16 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { GameAudio } from '@/lib/manorBall/engine/audio'
-import { VIEW_H, VIEW_W, type MatchConfig } from '@/lib/manorBall/engine/constants'
+import {
+  SQUARE_VIEW,
+  VIEW_H,
+  VIEW_W,
+  WIDE_VIEW_H,
+  WIDE_VIEW_MAX_W,
+  WIDE_VIEW_MIN_W,
+  setViewSize,
+  type MatchConfig,
+} from '@/lib/manorBall/engine/constants'
 import { Match } from '@/lib/manorBall/engine/match'
 import { createPitchCanvas } from '@/lib/manorBall/engine/pitchArt'
 import { Crowd } from '@/lib/manorBall/engine/crowd'
@@ -62,7 +71,7 @@ const TOUCH_WRAP =
   'portrait:max-w-[min(100%,calc(100svh_-_15rem))] landscape:fixed landscape:inset-0 landscape:z-30 landscape:flex landscape:max-w-none landscape:items-center landscape:justify-center landscape:bg-black'
 const TOUCH_BAR = 'landscape:absolute landscape:inset-x-2 landscape:top-2 landscape:z-20 landscape:mb-0 landscape:items-start'
 const TOUCH_GROUP = 'landscape:flex-col landscape:items-start'
-const TOUCH_BOX = 'landscape:size-[100svh] landscape:max-w-full landscape:shrink-0 landscape:border-0 landscape:shadow-none'
+const TOUCH_BOX = 'landscape:max-w-none landscape:shrink-0 landscape:border-0 landscape:shadow-none'
 const SMALL_BTN = '!min-h-10 !px-3 !text-xs landscape:!min-h-8 landscape:!px-2 landscape:!text-[10px]'
 
 export default function MatchScreen({ fixture, setup, config, scheme, initialMuted, onExit }: Props) {
@@ -74,6 +83,7 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
   const [audio] = useState(() => new GameAudio(initialMuted))
   const [muted, setMuted] = useState(initialMuted)
   const [touch, setTouch] = useState(() => typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches)
+  const [aspect, setAspect] = useState(() => (typeof window !== 'undefined' ? window.innerWidth / window.innerHeight : 1))
   const [view, setView] = useState<View>('summary')
   const [showStats, setShowStats] = useState(false)
   const versionRef = useRef(0)
@@ -95,6 +105,36 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
   const phase = match.phase
   const playing = PLAYING.has(phase)
   const keys = KEYS[scheme]
+
+  // Handheld in landscape: a wide view that matches the screen shape shows much more of the pitch.
+  const wide = touch && aspect > 1
+  const viewW = wide ? Math.max(WIDE_VIEW_MIN_W, Math.min(WIDE_VIEW_MAX_W, Math.round((WIDE_VIEW_H * aspect) / 2) * 2)) : SQUARE_VIEW
+  const viewH = wide ? WIDE_VIEW_H : SQUARE_VIEW
+  const sizeRef = useRef({ w: viewW, h: viewH })
+
+  useEffect(() => {
+    sizeRef.current = { w: viewW, h: viewH }
+  }, [viewW, viewH])
+
+  useEffect(() => {
+    const onResize = () => setAspect(window.innerWidth / window.innerHeight)
+    window.addEventListener('resize', onResize)
+    window.addEventListener('orientationchange', onResize)
+    return () => {
+      window.removeEventListener('resize', onResize)
+      window.removeEventListener('orientationchange', onResize)
+    }
+  }, [])
+
+  // Mobile browsers only allow audio after a touch or click, and can suspend it again later.
+  useEffect(() => {
+    const unlock = () => audio.unlock()
+    const events = ['touchend', 'click', 'keydown'] as const
+    for (const e of events) window.addEventListener(e, unlock, { passive: true })
+    return () => {
+      for (const e of events) window.removeEventListener(e, unlock)
+    }
+  }, [audio])
 
   // Keyboard capture only while the pitch is the thing being controlled.
   useEffect(() => {
@@ -131,6 +171,8 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
     const frame = (now: number) => {
       const dt = Math.min(0.1, (now - last) / 1000)
       last = now
+      const size = sizeRef.current
+      if (VIEW_W !== size.w || VIEW_H !== size.h) setViewSize(size.w, size.h)
       const pause = match.input.consume('pause')
       const skip = match.input.consume('skip')
       if (pause && (match.live || match.dead || match.paused)) match.setPaused(!match.paused)
@@ -228,13 +270,16 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
           </div>
         </div>
 
-        <div className={`relative border-2 border-yellow-400 bg-black shadow-[6px_6px_0_0_#000] ${touch ? TOUCH_BOX : ''}`}>
+        <div
+          className={`relative border-2 border-yellow-400 bg-black shadow-[6px_6px_0_0_#000] ${touch ? TOUCH_BOX : ''}`}
+          style={wide ? { width: `min(100vw, calc(100svh * ${viewW / viewH}))` } : undefined}
+        >
           <canvas
             ref={canvasRef}
-            width={VIEW_W}
-            height={VIEW_H}
+            width={viewW}
+            height={viewH}
             className="block w-full touch-none select-none [image-rendering:pixelated]"
-            style={{ aspectRatio: `${VIEW_W} / ${VIEW_H}` }}
+            style={{ aspectRatio: `${viewW} / ${viewH}` }}
             role="img"
             aria-label={`Manor Ball match: ${home.data.name} v ${away.data.name}`}
             onPointerDown={() => {

@@ -12,9 +12,21 @@ export const CY = PITCH_H / 2
 /** Run-off, advertising boards and stands drawn around the pitch. */
 export const MARGIN = 84
 
-/** Canvas size in logical pixels (square). It shows VIEW_H of pitch length and VIEW_W of pitch width. */
-export const VIEW_W = 420
-export const VIEW_H = 420
+/** Canvas size in logical pixels. It shows view height of pitch length and view width of pitch width. */
+export const SQUARE_VIEW = 420
+/** Phones in landscape get a wide view matching the screen shape, so more of the pitch is visible. */
+export const WIDE_VIEW_H = 400
+export const WIDE_VIEW_MIN_W = 480
+export const WIDE_VIEW_MAX_W = 800
+
+// Live bindings: updated by setViewSize when the screen orientation changes.
+export let VIEW_W = SQUARE_VIEW
+export let VIEW_H = SQUARE_VIEW
+
+export function setViewSize(w: number, h: number) {
+  VIEW_W = w
+  VIEW_H = h
+}
 
 /** Simulation speed relative to the original tuning. The match clock still runs in real time. */
 export const GAME_SPEED = 0.74

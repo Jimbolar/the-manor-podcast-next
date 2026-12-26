@@ -4,7 +4,7 @@ import ManorBallApp from '@/components/manor-ball/ManorBallApp'
 
 export const metadata = {
   title: 'Manor Ball | The Manor Podcast',
-  description: 'Manor Ball: Oxford United arcade football. Fast. Unpredictable. Slightly ridiculous.',
+  description: 'Manor Ball: Oxford United arcade football. Retro OUFC Pixel Fun.',
 }
 
 export default function ManorBallPage() {
