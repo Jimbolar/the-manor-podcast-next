@@ -177,6 +177,9 @@ export class GameAudio {
       case 'cheer':
         this.swell(0.2, 2)
         break
+      case 'buildup':
+        this.swell(0.09, 1.6)
+        break
       case 'ui':
         this.tone(t, 'sine', 660, 880, 0.07, 0.2)
         break

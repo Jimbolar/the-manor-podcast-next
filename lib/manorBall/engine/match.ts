@@ -33,6 +33,7 @@ import {
 import { InputController, passPowerFromHold, powerFromHold } from './input'
 import { angleDiff, angleTo, clamp, dist, gauss, mulberry32, rotateToward, type Rng } from './math'
 import { integrateBall, predictAt, projectToLine } from './physics'
+import { TUNING } from './tuning'
 
 export type Phase =
   | 'PRE_MATCH'
@@ -55,6 +56,7 @@ export type SfxName =
   | 'whistle'
   | 'goal'
   | 'cheer'
+  | 'buildup'
   | 'save'
   | 'card'
   | 'bounce'
@@ -111,7 +113,9 @@ const PICKUP_R = 11
 const KEEPER_R = 16
 const SLIDE_TIME = 0.55
 const MAX_TOASTS = 3
-
+const WOODWORK_SHAKE = 0.22
+const AFTERTOUCH_TIME = 0.32
+const AFTERTOUCH_TURN = 1.7
 const goalFor = (attackDir: 1 | -1) => (attackDir === 1 ? PITCH_W : 0)
 
 export class Match {
@@ -179,6 +183,17 @@ export class Match {
   camX = CX - VIEW_H / 2
   /** Camera origin across the pitch width (the screen shows VIEW_W of it). */
   camY = CY - VIEW_W / 2
+  /** Short-lived camera offset used for woodwork shake. */
+  shakeX = 0
+  shakeY = 0
+  private shakeT = 0
+  /** Aftertouch: who may still bend the ball and for how long. */
+  private curveBy: Athlete | null = null
+  private curveT = 0
+  private curveShot = false
+  private curveUsed = false
+  private buildUpT = 0
+  private inFinalThird = false
   banner: Banner | null = null
   toasts: Toast[] = []
   log: MatchLogEvent[] = []
@@ -480,8 +495,26 @@ export class Match {
     if (this.phase !== 'FIRST_HALF' && this.phase !== 'SECOND_HALF') return
 
     if (this.poss !== null) this.teams[this.poss].stats.possession += dt
+    this.trackBuildUp(dt)
     this.autoSwitch(dt)
     this.checkHalfEnd()
+  }
+
+  /** Swells the crowd once each time a side carries the ball into the final third. */
+  private trackBuildUp(dt: number) {
+    if (!TUNING.crowdBuildUp) return
+    this.buildUpT = Math.max(0, this.buildUpT - dt)
+    const b = this.ball
+    const side = b.owner ? b.owner.side : this.poss
+    if (side === null) return
+    const dir = this.teams[side].attackDir
+    const frac = dir === 1 ? b.x / PITCH_W : 1 - b.x / PITCH_W
+    const inside = frac > 0.72 && Math.abs(b.y - CY) < BOX_HALF + 90
+    if (inside && !this.inFinalThird && this.buildUpT <= 0) {
+      this.sfx('buildup')
+      this.buildUpT = 6
+    }
+    this.inFinalThird = inside
   }
 
   private assignRoles() {
@@ -610,7 +643,7 @@ export class Match {
         if (a.actionT > SLIDE_TIME) {
           a.action = 'fallen'
           a.actionT = 0
-          a.actionDur = a.slideHit ? 0.3 : 0.55
+          a.actionDur = TUNING.tackleRecovery ? (a.slideHit ? 0.42 : 0.9) : a.slideHit ? 0.3 : 0.55
           a.vx = a.vy = 0
         }
         this.clampAthlete(a)
@@ -724,10 +757,16 @@ export class Match {
 
     const o = b.owner
     if (o) {
-      const off = 7 + Math.sin(o.anim * 0.9) * 1.2
+      this.curveT = 0
+      let off = 7 + Math.sin(o.anim * 0.9) * 1.2
+      let k = Math.min(1, dt * 22)
+      if (TUNING.dribbleNudge) {
+        // Push the ball ahead of a runner and let it trail on turns, so it is never glued to the feet.
+        off += Math.min(Math.hypot(o.vx, o.vy), 200) * 0.107
+        k = Math.min(1, dt * 13)
+      }
       const tx = o.x + Math.cos(o.facing) * off
       const ty = o.y + Math.sin(o.facing) * off
-      const k = Math.min(1, dt * 22)
       b.x += (tx - b.x) * k
       b.y += (ty - b.y) * k
       b.z = 0
@@ -738,8 +777,48 @@ export class Match {
       return
     }
 
+    if (this.curveT > 0) this.applyAftertouch(dt)
     const impact = integrateBall(b, dt)
     if (impact > 120) this.sfx('bounce')
+  }
+
+  /** Lets the player who just kicked bend the ball with left or right on the stick for a moment. */
+  private startCurve(a: Athlete, shot: boolean) {
+    if (!TUNING.aftertouch || !this.isHuman(a)) return
+    this.curveBy = a
+    this.curveT = AFTERTOUCH_TIME
+    this.curveShot = shot
+    this.curveUsed = false
+  }
+
+  private applyAftertouch(dt: number) {
+    const b = this.ball
+    const by = this.curveBy
+    this.curveT -= dt
+    if (!by || b.lastTouch !== by || b.owner) {
+      this.curveT = 0
+      return
+    }
+    const speed = Math.hypot(b.vx, b.vy)
+    if (speed > 60) {
+      const mv = this.humanMove()
+      let lat = clamp((b.vx * mv.y - b.vy * mv.x) / speed, -1, 1)
+      if (Math.abs(lat) < 0.2) lat = 0
+      if (lat !== 0) {
+        this.curveUsed = true
+        const ang = lat * AFTERTOUCH_TURN * dt
+        const c = Math.cos(ang)
+        const s = Math.sin(ang)
+        const vx = b.vx
+        b.vx = vx * c - b.vy * s
+        b.vy = vx * s + b.vy * c
+      }
+    }
+    if (this.curveT <= 0 && this.curveShot && this.curveUsed) {
+      // The flight path changed, so the keeper has to react to the new one.
+      this.incoming = null
+      this.planKeeper(by, false, false)
+    }
   }
 
   kickBall(a: Athlete, ang: number, v: number, vz: number, sfx: SfxName, z = 0, g = 1) {
@@ -777,6 +856,7 @@ export class Match {
     const angle = ang + gauss(this.rng) * sigma
     const v0 = 150 + 330 * power
     this.kickBall(a, angle, v0, lob ? 120 + 90 * power : 0, 'kick', lob ? 2 : 0)
+    this.startCurve(a, false)
   }
 
   doThrow(a: Athlete, ang: number, power: number) {
@@ -808,17 +888,17 @@ export class Match {
     this.kickBall(a, angle, v, vz, 'shoot', 0, g)
     this.teams[a.side].stats.shots++
     this.planKeeper(a, opts.penalty === true)
-  }
+    this.startCurve(a, true)  }
 
   /** Projects a shot to the goal line and pre-rolls how the keeper copes. */
-  private planKeeper(shooter: Athlete, penalty: boolean) {
+  private planKeeper(shooter: Athlete, penalty: boolean, count = true) {
     const b = this.ball
     const gx = this.goalX(shooter.side)
     const proj = projectToLine(b, gx)
     if (!proj) return
     if (Math.abs(proj.y - CY) >= GOAL_HALF - 1 || proj.z >= BAR_H) return
 
-    this.teams[shooter.side].stats.onTarget++
+    if (count) this.teams[shooter.side].stats.onTarget++
     const defSide = (1 - shooter.side) as Side
     const gk = this.keeperOf(defSide)
     if (!gk) {
@@ -832,6 +912,12 @@ export class Match {
     const central = 1 - clamp(Math.abs(proj.y - CY) / GOAL_HALF, 0, 1)
     let p = 0.3 + 0.62 * k - 0.3 * sp + 0.16 * central - (proj.z > 18 ? 0.08 : 0) - (penalty ? 0.12 : 0)
     if (proj.t < 0.18) p -= 0.25
+    if (TUNING.keeperAngles) {
+      // A keeper who has come well off his line can be chipped; a low drive in the corner beats a late one.
+      const off = Math.abs(gk.x - gx)
+      if (proj.z > 14 && off > 26) p -= clamp((off - 26) / 60, 0, 0.4)
+      if (proj.z < 10 && Math.abs(proj.y - CY) > GOAL_HALF * 0.6) p -= 0.08
+    }
     p = clamp(p, 0.06, 0.93)
 
     let result: Incoming['result'] = 'goal'
@@ -959,11 +1045,16 @@ export class Match {
     // Pressure steals while the ball is being carried.
     const owner = b.owner
     if (owner) {
+      // A ball that has run away from the carrier's feet is easier to nick.
+      const exposed = TUNING.dribbleNudge ? clamp((dist(b.x, b.y, owner.x, owner.y) - 9) / 5, 0, 1) : 0
+      const reach = TUNING.dribbleNudge ? 10 : 9
       for (const o of this.teams[1 - owner.side].athletes) {
         if (!o.onPitch || o.noBall > 0 || (o.action !== 'idle' && o.action !== 'kick')) continue
-        if (dist(o.x, o.y, owner.x, owner.y) > 9) continue
+        const dOwner = dist(o.x, o.y, owner.x, owner.y)
+        const dBall = TUNING.dribbleNudge ? dist(o.x, o.y, b.x, b.y) : 1e9
+        if (Math.min(dOwner, dBall) > reach) continue
         const ratio = clamp(o.tackling / Math.max(1, (owner.pace + owner.passing) / 2), 0.5, 1.5)
-        if (this.rng() < 0.55 * ratio * dt) {
+        if (this.rng() < 0.55 * ratio * (1 + exposed * 1.5) * dt) {
           const ang = angleTo(owner.x, owner.y, o.x, o.y)
           this.dropBall(owner, Math.cos(ang) * 80, Math.sin(ang) * 80)
           owner.noBall = 0.4
@@ -993,7 +1084,7 @@ export class Match {
     a.slideHit = false
     const speed = Math.hypot(a.vx, a.vy)
     a.slideSpeed = Math.max(150, speed * 1.1 + 60) * (a.sprinting ? 1.12 : 1)
-    a.tackleCd = 1.6
+    a.tackleCd = TUNING.tackleRecovery ? 2 : 1.6
     this.sfx('bounce')
   }
 
@@ -1358,6 +1449,7 @@ export class Match {
           b.vy = b.vy * 0.5 + (cy < CY ? -1 : 1) * 50
           this.incoming = null
           this.sfx('post')
+          this.shakeT = TUNING.woodworkShake ? WOODWORK_SHAKE : 0
           this.toast('OFF THE POST!')
           return
         }
@@ -1372,6 +1464,7 @@ export class Match {
             b.vz = -Math.abs(b.vz) * 0.5 - 20
             this.incoming = null
             this.sfx('post')
+            this.shakeT = TUNING.woodworkShake ? WOODWORK_SHAKE : 0
             this.toast('OFF THE BAR!')
             return
           }
@@ -1985,6 +2078,14 @@ export class Match {
   }
 
   private updateCamera(dt: number) {
+    this.shakeT = Math.max(0, this.shakeT - dt)
+    if (this.shakeT > 0) {
+      const amp = (this.shakeT / WOODWORK_SHAKE) * 3
+      this.shakeX = Math.sin(this.time * 131) * amp
+      this.shakeY = Math.cos(this.time * 107) * amp
+    } else {
+      this.shakeX = this.shakeY = 0
+    }
     const b = this.ball
     let tx = b.x
     let ty = b.y

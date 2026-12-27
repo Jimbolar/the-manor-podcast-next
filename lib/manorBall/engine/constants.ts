@@ -5,6 +5,8 @@
 // these coordinates; the renderer rotates the pitch a quarter turn so play runs
 // up and down the screen, with the human side always attacking upwards.
 
+import { TUNING } from './tuning'
+
 export const PITCH_W = 1120
 export const PITCH_H = 880
 export const CX = PITCH_W / 2
@@ -31,16 +33,18 @@ export function setViewSize(w: number, h: number) {
 /** Simulation speed relative to the original tuning. The match clock still runs in real time. */
 export const GAME_SPEED = 0.74
 
-export const GOAL_HALF = 46
+const SWOS = TUNING.pitchProportions
+
+export const GOAL_HALF = SWOS ? 56 : 46
 export const GOAL_DEPTH = 26
 export const BAR_H = 26
 export const BALL_R = 3
 
-export const BOX_DEPTH = 190
-export const BOX_HALF = 210
-export const SIX_DEPTH = 62
-export const SIX_HALF = 96
-export const PEN_SPOT = 124
+export const BOX_DEPTH = SWOS ? 150 : 190
+export const BOX_HALF = SWOS ? 246 : 210
+export const SIX_DEPTH = SWOS ? 54 : 62
+export const SIX_HALF = SWOS ? 110 : 96
+export const PEN_SPOT = SWOS ? 100 : 124
 export const CENTRE_R = 70
 
 export const GRAVITY = 520

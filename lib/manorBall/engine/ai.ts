@@ -5,6 +5,7 @@ import type { Athlete, Side } from './entities'
 import { angleTo, clamp, dist, distToSegment } from './math'
 import type { Match, SetPiece } from './match'
 import { powerForDistance } from './physics'
+import { TUNING } from './tuning'
 
 const PULL: Record<SlotKind, number> = {
   GK: 0, CB: 0.22, FB: 0.26, WB: 0.3, DM: 0.3, CM: 0.36, AM: 0.4, WM: 0.4, W: 0.42, ST: 0.45,
@@ -240,6 +241,28 @@ function keeperAI(m: Match, a: Athlete, dt: number) {
   }
 
   const bd = dist(b.x, b.y, gx, CY)
+  if (TUNING.keeperAngles) {
+    // Stand on the line from goal centre to the ball, and close down a lone attacker.
+    const rel2 = inward * (b.x - gx)
+    const ul = bd || 1
+    let depth = 12 + clamp((420 - bd) * 0.025, 0, 10)
+    const carrier = b.owner && b.owner.side !== a.side ? b.owner : null
+    if (carrier && bd < 240) {
+      const covered = team.athletes.some(
+        (t) =>
+          t !== a &&
+          t.onPitch &&
+          !t.isKeeper &&
+          dist(t.x, t.y, gx, CY) < bd - 8 &&
+          dist(t.x, t.y, carrier.x, carrier.y) < 70,
+      )
+      if (!covered) depth = clamp(bd * 0.32, 26, 62)
+    }
+    const tx = gx + inward * Math.max(4, (rel2 / ul) * depth)
+    const ty2 = CY + clamp(((b.y - CY) / ul) * depth, -GOAL_HALF + 8, GOAL_HALF - 8)
+    moveTo(a, tx, ty2, depth > 30 ? 1 : 0.9)
+    return
+  }
   const depth = 12 + clamp((420 - bd) * 0.025, 0, 10)
   const ty = CY + clamp((b.y - CY) * 0.28, -GOAL_HALF + 10, GOAL_HALF - 10)
   moveTo(a, gx + inward * depth, ty, 0.9)
@@ -271,6 +294,44 @@ function deadBallAI(m: Match, a: Athlete) {
     }
   }
   moveTo(a, p.x, p.y, 0.9)
+}
+
+/** The first on-pitch striker and the first wide or attacking midfielder act as the side's runners. */
+function isRunner(m: Match, a: Athlete): boolean {
+  const team = m.teams[a.side]
+  const slots = FORMATIONS[team.formation].slots
+  const kind = slots[a.slot]?.kind
+  if (kind !== 'ST' && kind !== 'W' && kind !== 'WM' && kind !== 'AM') return false
+  const group = (k: SlotKind) => (kind === 'ST' ? k === 'ST' : k === 'W' || k === 'WM' || k === 'AM')
+  for (const t of team.athletes) {
+    if (!t.onPitch || t.slot < 0 || t.isKeeper) continue
+    const k = slots[t.slot]?.kind
+    if (k && group(k)) return t === a
+  }
+  return false
+}
+
+/** A diagonal run in behind the last defender, or null when the run is not on. */
+function runBehind(m: Match, a: Athlete): Point | null {
+  const owner = m.ball.owner
+  if (!owner || owner.side !== a.side || owner === a || owner.isKeeper || !isRunner(m, a)) return null
+  const dir = m.teams[a.side].attackDir
+  const progress = dir === 1 ? owner.x / PITCH_W : 1 - owner.x / PITCH_W
+  if (progress > 0.78 || progress < 0.2) return null
+  let line = dir === 1 ? 0 : PITCH_W
+  let deepest = -1e9
+  for (const o of m.teams[1 - a.side].athletes) {
+    if (!o.onPitch || o.isKeeper) continue
+    const v = dir * o.x
+    if (v > deepest) {
+      deepest = v
+      line = o.x
+    }
+  }
+  const tx = clamp(Math.max(line + dir * 30, a.x), 60, PITCH_W - 60)
+  const central = Math.abs(a.y - CY) < 130
+  const ty = central ? a.y + (owner.y < CY ? 1 : -1) * 130 : a.y + (CY - a.y) * 0.55
+  return { x: tx, y: clamp(ty, 40, PITCH_H - 40) }
 }
 
 export function runAI(m: Match, a: Athlete, dt: number): void {
@@ -333,6 +394,12 @@ export function runAI(m: Match, a: Athlete, dt: number): void {
   let ty = anchor.y
 
   if (inPoss) {
+    const run = TUNING.offBallRuns ? runBehind(m, a) : null
+    if (run) {
+      moveTo(a, run.x, run.y, 1)
+      a.sprinting = true
+      return
+    }
     if (slot && (slot.kind === 'ST' || slot.kind === 'W' || slot.kind === 'AM' || slot.kind === 'WM')) {
       tx += team.attackDir * (26 + 30 * Math.sin(m.time * 0.6 + a.slot))
       ty += Math.sin(m.time * 0.9 + a.slot * 2) * 28

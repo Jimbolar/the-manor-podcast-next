@@ -1,4 +1,7 @@
 import { GRAVITY } from './constants'
+import { TUNING } from './tuning'
+
+const BOUNCE = TUNING.bouncyBall ? 0.55 : 0.5
 
 export interface BallState {
   x: number
@@ -28,7 +31,7 @@ export function integrateBall(s: BallState, dt: number): number {
     s.z = 0
     if (s.vz < -55) {
       impact = -s.vz
-      s.vz = -s.vz * 0.5
+      s.vz = -s.vz * BOUNCE
     } else {
       s.vz = 0
     }

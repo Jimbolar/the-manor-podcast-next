@@ -31,8 +31,8 @@ interface Projection {
 
 function projection(m: Match): Projection {
   const dir = m.viewDir
-  const camX = Math.round(m.camX)
-  const camY = Math.round(m.camY)
+  const camX = Math.round(m.camX + m.shakeX)
+  const camY = Math.round(m.camY + m.shakeY)
   if (dir === 1) {
     return { dir, camX, camY, sx: (y) => y - camY, sy: (x) => camX + VIEW_H - x }
   }
