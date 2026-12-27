@@ -14,6 +14,7 @@ import {
 } from '@/lib/manorBall/engine/constants'
 import { Match } from '@/lib/manorBall/engine/match'
 import { createPitchCanvas } from '@/lib/manorBall/engine/pitchArt'
+import { loadSpriteAtlas, type SpriteAtlas } from '@/lib/manorBall/engine/sprites'
 import { Crowd } from '@/lib/manorBall/engine/crowd'
 import { render } from '@/lib/manorBall/engine/render'
 import { saveMuted, saveResult, type ControlScheme } from '@/lib/manorBall/storage'
@@ -166,6 +167,12 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
     if (!canvas || !ctx) return
     const pitch = createPitchCanvas()
     const crowd = new Crowd(match.teams[0].data.kits, match.teams[1].data.kits, `${match.teams[0].data.slug}-${match.teams[1].data.slug}`)
+    // Players use the code-drawn sprites until the sprite atlas has loaded.
+    let sprites: SpriteAtlas | null = null
+    let disposed = false
+    void loadSpriteAtlas().then((atlas) => {
+      if (!disposed) sprites = atlas
+    })
     let raf = 0
     let last = performance.now()
     const frame = (now: number) => {
@@ -179,11 +186,14 @@ export default function MatchScreen({ fixture, setup, config, scheme, initialMut
       if (skip && match.phase === 'REPLAY') match.skipReplay()
       match.update(dt)
       for (const s of match.drainSfx()) audio.play(s)
-      render(ctx, match, { pitch, crowd, passKey: KEYS[match.input.scheme].pass, shootKey: KEYS[match.input.scheme].shoot })
+      render(ctx, match, { pitch, crowd, sprites, passKey: KEYS[match.input.scheme].pass, shootKey: KEYS[match.input.scheme].shoot })
       raf = requestAnimationFrame(frame)
     }
     raf = requestAnimationFrame(frame)
-    return () => cancelAnimationFrame(raf)
+    return () => {
+      disposed = true
+      cancelAnimationFrame(raf)
+    }
   }, [match, audio])
 
   useEffect(() => {

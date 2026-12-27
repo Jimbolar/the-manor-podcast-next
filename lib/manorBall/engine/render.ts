@@ -4,10 +4,13 @@ import { drawCrowd, type Crowd } from './crowd'
 import type { Athlete, TeamState } from './entities'
 import { drawText, textWidth } from './font'
 import type { Match } from './match'
+import { IDLE_FRAME, ROW, RUN_FRAMES, drawCell, type SpriteAtlas } from './sprites'
 
 export interface RenderOptions {
   pitch: HTMLCanvasElement
   crowd: Crowd
+  /** Player sprites; null or missing draws the code-drawn players instead. */
+  sprites?: SpriteAtlas | null
   /** Key labels shown in set-piece hints, e.g. `A` and `S`. */
   passKey: string
   shootKey: string
@@ -173,7 +176,16 @@ function lying(ctx: CanvasRenderingContext2D, a: Athlete, p: Palette, x: number,
   }
 }
 
-function drawAthlete(ctx: CanvasRenderingContext2D, a: Athlete, team: TeamState, x: number, y: number, time: number, facing: number) {
+function drawAthlete(
+  ctx: CanvasRenderingContext2D,
+  a: Athlete,
+  team: TeamState,
+  x: number,
+  y: number,
+  time: number,
+  facing: number,
+  sprites: SpriteAtlas | null,
+) {
   const p = paletteFor(a, team)
   const lyingDown = a.action === 'slide' || a.action === 'fallen' || a.action === 'injured' || a.action === 'dive'
   // Shadow.
@@ -181,8 +193,62 @@ function drawAthlete(ctx: CanvasRenderingContext2D, a: Athlete, team: TeamState,
   if (lyingDown) ctx.fillRect(x - 8, y - 1, 16, 3)
   else ctx.fillRect(x - 4, y - 1, 8, 2)
 
-  if (lyingDown) lying(ctx, a, p, x, y, a.action === 'dive', facing)
+  if (sprites) drawSpriteAthlete(ctx, sprites, a, p, x, y, time, facing, lyingDown)
+  else if (lyingDown) lying(ctx, a, p, x, y, a.action === 'dive', facing)
   else standing(ctx, a, p, x, y, time, facing)
+}
+
+/** Draws a player from the sprite atlas. Poses mirror the code-drawn ones in `standing` and `lying`. */
+function drawSpriteAthlete(
+  ctx: CanvasRenderingContext2D,
+  sprites: SpriteAtlas,
+  a: Athlete,
+  p: Palette,
+  x: number,
+  y: number,
+  time: number,
+  facing: number,
+  lyingDown: boolean,
+) {
+  const sheet = sprites.sheetFor(p)
+
+  if (lyingDown) {
+    const dx = Math.cos(facing)
+    const dy = Math.sin(facing)
+    const horizontal = Math.abs(dx) >= Math.abs(dy) * 0.7
+    const s = horizontal ? (dx >= 0 ? 1 : -1) : dy >= 0 ? 1 : -1
+    const lift = a.action === 'dive' ? 3 : 0
+    const drop = 2 - lift
+    if (a.action === 'slide') {
+      // Feet lead the slide.
+      if (horizontal) drawCell(ctx, sheet, ROW.slide, 0, x, y, s < 0, false, drop)
+      else drawCell(ctx, sheet, ROW.slide, s > 0 ? 1 : 2, x, y, false, false, drop)
+    } else if (horizontal) {
+      // Dives, falls and injuries: head towards the facing side.
+      if (a.action === 'dive') drawCell(ctx, sheet, ROW.ground, 0, x, y, s < 0, false, drop)
+      else drawCell(ctx, sheet, ROW.ground, 3, x, y, s > 0, false, drop)
+    } else {
+      drawCell(ctx, sheet, ROW.ground, 2, x, y, false, s < 0, drop)
+    }
+    return
+  }
+
+  const { dir, flip } = dirOf(facing)
+  const moving = Math.hypot(a.vx, a.vy) > 12
+  const col = dir === 'down' ? 0 : dir === 'up' ? 1 : 2
+  if (a.action === 'celebrate') {
+    const hop = Math.round(Math.abs(Math.sin(time * 9 + a.slot)) * 3)
+    const pose = Math.floor(time * 5 + a.slot) % 2
+    drawCell(ctx, sheet, ROW.celebrate, col * 2 + pose, x, y - hop, dir === 'side' && flip)
+    return
+  }
+  if (a.action === 'kick') {
+    drawCell(ctx, sheet, ROW.kick, col, x, y, dir === 'side' && flip)
+    return
+  }
+  const frame = moving ? Math.floor(a.anim / 0.9) % RUN_FRAMES : IDLE_FRAME
+  const row = dir === 'down' ? ROW.runDown : dir === 'up' ? ROW.runUp : ROW.runSide
+  drawCell(ctx, sheet, row, frame, x, y, dir === 'side' && flip)
 }
 
 function drawBall(ctx: CanvasRenderingContext2D, m: Match, x: number, y: number) {
@@ -337,7 +403,7 @@ export function render(ctx: CanvasRenderingContext2D, m: Match, opts: RenderOpti
     const x = sxOf(a)
     const y = syOf(a)
     if (x < -24 || x > VIEW_W + 24 || y < -24 || y > VIEW_H + 40) continue
-    drawAthlete(ctx, a, m.teams[a.side], x, y, time, screenFacing(a.facing, proj.dir))
+    drawAthlete(ctx, a, m.teams[a.side], x, y, time, screenFacing(a.facing, proj.dir), opts.sprites ?? null)
   }
   if (!ballDrawn) drawBall(ctx, m, ballX, ballPy)
 

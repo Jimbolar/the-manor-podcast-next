@@ -23,4 +23,6 @@ export const TUNING = {
   crowdBuildUp: ALL,
   /** A slightly bouncier ball. */
   bouncyBall: ALL,
+  /** Players are drawn from public/images/manor-ball/players-atlas.png instead of in code. */
+  spriteSheet: ALL,
 }
