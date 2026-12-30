@@ -28,25 +28,14 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
-      <section
-        className="relative mb-10 overflow-hidden border-2 border-yellow-400 px-5 py-10 text-center shadow-[8px_8px_0_0_#000] sm:py-14"
-        style={{
-          backgroundColor: '#1d6b2b',
-          backgroundImage:
-            'repeating-linear-gradient(90deg, rgba(0,0,0,0.14) 0 48px, transparent 48px 96px), linear-gradient(rgba(0,33,71,0.82), rgba(0,33,71,0.82))',
-        }}
-      >
-        <p className="mb-2 text-sm font-bold uppercase tracking-[0.4em] text-yellow-400">Oxford United arcade football</p>
-        <h1
-          className="mb-3 leading-none text-yellow-400 drop-shadow-[4px_4px_0_#000]"
-          style={{ fontSize: 'clamp(3.5rem, 12vw, 8rem)' }}
-        >
-          Manor Ball
-        </h1>
-        <p className="text-lg uppercase tracking-widest text-white">Retro OUFC Pixel Fun</p>
-      </section>
+      <section className="mb-10 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+        <div className="text-center lg:text-left">
+          <p className="mb-2 text-sm font-bold uppercase tracking-[0.4em] text-yellow-400">Oxford United arcade football</p>
+          <h1 className="leading-none text-yellow-400" style={{ fontSize: 'clamp(3.5rem, 8vw, 6rem)' }}>
+            Manor Ball
+          </h1>
+        </div>
 
-      <div className="mb-10 grid gap-6 lg:grid-cols-2">
         {current ? (
           <Panel className="p-5">
             <p className="mb-1 text-xs font-bold uppercase tracking-[0.3em] text-yellow-400">Next match</p>
@@ -71,24 +60,7 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
             <p className="text-sm text-gray-200">There are no more fixtures to play. Check back when the next set of fixtures is added.</p>
           </Panel>
         )}
-
-        <Panel className="p-5">
-          <p className="mb-1 text-xs font-bold uppercase tracking-[0.3em] text-gray-300">Up next</p>
-          {current && next ? (
-            <>
-              <h2 className="mb-2 text-4xl leading-none text-gray-100 sm:text-5xl">{title(next)}</h2>
-              <p className="mb-1 text-sm text-gray-200">{formatKickoff(next.kickoff)} at {next.venue}</p>
-              <p className="mt-3 border-2 border-dashed border-yellow-400/60 bg-black/30 p-3 text-sm text-yellow-200">
-                <strong className="uppercase tracking-widest">Locked. </strong>
-                Unlocks after {title(current)} has concluded in real life
-                {board.unlockAtMs ? ` (expected ${formatMs(board.unlockAtMs)}).` : '.'}
-              </p>
-            </>
-          ) : (
-            <p className="text-sm text-gray-200">{current ? 'That is the last fixture on the list.' : 'Nothing is locked.'}</p>
-          )}
-        </Panel>
-      </div>
+      </section>
 
       <section className="mb-10 grid gap-6 lg:grid-cols-2">
         <div>
@@ -104,7 +76,7 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
         </div>
 
         <fieldset>
-          <legend className="mb-2 text-3xl text-yellow-400">Controls</legend>
+          <legend className="mb-2 font-heading text-3xl text-yellow-400">Controls</legend>
           <div className="mb-3 flex flex-col gap-2">
             {SCHEMES.map((s) => (
               <label
@@ -133,6 +105,23 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
           </p>
         </fieldset>
       </section>
+
+      <Panel className="mb-10 p-5">
+        <p className="mb-1 text-xs font-bold uppercase tracking-[0.3em] text-gray-300">Up next</p>
+        {current && next ? (
+          <>
+            <h2 className="mb-2 text-4xl leading-none text-gray-100 sm:text-5xl">{title(next)}</h2>
+            <p className="mb-1 text-sm text-gray-200">{formatKickoff(next.kickoff)} at {next.venue}</p>
+            <p className="mt-3 border-2 border-dashed border-yellow-400/60 bg-black/30 p-3 text-sm text-yellow-200">
+              <strong className="uppercase tracking-widest">Locked. </strong>
+              Unlocks after {title(current)} has concluded in real life
+              {board.unlockAtMs ? ` (expected ${formatMs(board.unlockAtMs)}).` : '.'}
+            </p>
+          </>
+        ) : (
+          <p className="text-sm text-gray-200">{current ? 'That is the last fixture on the list.' : 'Nothing is locked.'}</p>
+        )}
+      </Panel>
 
       <section>
         <h2 className="mb-3 text-3xl text-yellow-400">Season fixtures</h2>
