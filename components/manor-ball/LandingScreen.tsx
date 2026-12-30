@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import type { FixtureBoard } from '@/lib/manorBall/fixtures'
 import type { ControlScheme } from '@/lib/manorBall/storage'
 import type { Fixture, StoredResult, TeamsBySlug } from '@/lib/manorBall/types'
@@ -28,38 +29,50 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-10">
-      <section className="mb-10 grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
-        <div className="text-center lg:text-left">
+      <section className="mb-10">
+        <div className="mb-8 text-center">
           <p className="mb-2 text-sm font-bold uppercase tracking-[0.4em] text-yellow-400">Oxford United arcade football</p>
           <h1 className="leading-none text-yellow-400" style={{ fontSize: 'clamp(3.5rem, 8vw, 6rem)' }}>
             Manor Ball
           </h1>
         </div>
 
-        {current ? (
-          <Panel className="p-5">
-            <p className="mb-1 text-xs font-bold uppercase tracking-[0.3em] text-yellow-400">Next match</p>
-            <h2 className="mb-2 text-4xl leading-none text-white sm:text-5xl">{title(current)}</h2>
-            <p className="mb-1 text-sm text-gray-200">
-              {current.competition}
-              {current.matchweek ? `, matchweek ${current.matchweek}` : ''}
-            </p>
-            <p className="mb-1 text-sm text-gray-200">{formatKickoff(current.kickoff)} at {current.venue}</p>
-            {results[current.id] && (
-              <p className="mb-1 text-sm text-yellow-300">
-                Last played: {results[current.id].homeName} {results[current.id].homeGoals}-{results[current.id].awayGoals} {results[current.id].awayName}
+        <div className="grid items-stretch gap-8 lg:grid-cols-2 lg:gap-12">
+          {current ? (
+            <Panel className="flex flex-col justify-center p-5">
+              <p className="mb-1 text-xs font-bold uppercase tracking-[0.3em] text-yellow-400">Next match</p>
+              <h2 className="mb-2 text-4xl leading-none text-white sm:text-5xl">{title(current)}</h2>
+              <p className="mb-1 text-sm text-gray-200">
+                {current.competition}
+                {current.matchweek ? `, matchweek ${current.matchweek}` : ''}
               </p>
-            )}
-            <div className="mt-5">
-              <ArcadeButton onClick={() => onPlay(current)}>Play match</ArcadeButton>
-            </div>
-          </Panel>
-        ) : (
-          <Panel className="p-5">
-            <h2 className="mb-2 text-4xl leading-none text-white">Season complete</h2>
-            <p className="text-sm text-gray-200">There are no more fixtures to play. Check back when the next set of fixtures is added.</p>
-          </Panel>
-        )}
+              <p className="mb-1 text-sm text-gray-200">{formatKickoff(current.kickoff)} at {current.venue}</p>
+              {results[current.id] && (
+                <p className="mb-1 text-sm text-yellow-300">
+                  Last played: {results[current.id].homeName} {results[current.id].homeGoals}-{results[current.id].awayGoals} {results[current.id].awayName}
+                </p>
+              )}
+              <div className="mt-5">
+                <ArcadeButton onClick={() => onPlay(current)}>Play match</ArcadeButton>
+              </div>
+            </Panel>
+          ) : (
+            <Panel className="flex flex-col justify-center p-5">
+              <h2 className="mb-2 text-4xl leading-none text-white">Season complete</h2>
+              <p className="text-sm text-gray-200">There are no more fixtures to play. Check back when the next set of fixtures is added.</p>
+            </Panel>
+          )}
+
+          <Image
+            src="/images/manor-ball/manor-ball-preview.jpeg"
+            alt="A screenshot of Manor Ball, the Oxford United arcade football game"
+            width={2304}
+            height={1728}
+            sizes="(min-width: 1024px) 480px, 100vw"
+            priority
+            className="h-auto w-full border-2 border-white/10 lg:h-full lg:object-cover"
+          />
+        </div>
       </section>
 
       <section className="mb-10 grid gap-6 lg:grid-cols-2">
