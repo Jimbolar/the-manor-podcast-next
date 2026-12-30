@@ -652,6 +652,7 @@ export class Match {
       case 'dive': {
         a.actionT += dt
         a.y += (a.diveTarget - a.y) * Math.min(1, dt * 10)
+        if (a.diveX !== null) a.x += (a.diveX - a.x) * Math.min(1, dt * 10)
         a.vx = a.vy = 0
         if (a.actionT > 0.65) {
           a.action = 'fallen'
@@ -946,8 +947,43 @@ export class Match {
     if (this.ball.shotT < inc.react) return
     a.action = 'dive'
     a.actionT = 0
+    a.diveX = null
     a.diveTarget = inc.gkY
     a.facing = Math.sin(inc.gkY - a.y) >= 0 ? Math.PI / 2 : -Math.PI / 2
+  }
+
+  /** The keeper throws himself at the ball at a carrier's feet. */
+  keeperSmother(a: Athlete) {
+    const b = this.ball
+    a.action = 'dive'
+    a.actionT = 0
+    a.diveHit = false
+    a.diveX = b.x
+    a.diveTarget = b.y
+    a.tackleCd = 2.5
+    a.facing = angleTo(a.x, a.y, b.x, b.y)
+  }
+
+  private smotherContacts(gk: Athlete) {
+    const b = this.ball
+    const owner = b.owner
+    if (!owner || owner.side === gk.side || gk.actionT < 0.04) return
+    if (dist(gk.x, gk.y, b.x, b.y) > 17 && dist(gk.x, gk.y, owner.x, owner.y) > 17) return
+    gk.diveHit = true
+    const skill = (gk.tackling * 0.6 + gk.overall * 0.4) / 10
+    const pWin = clamp(0.5 + 0.35 * skill - (owner.pace + owner.passing) / 60, 0.3, 0.85)
+    if (this.rng() < pWin) {
+      this.giveBall(gk)
+      this.sfx('save')
+      this.toast('KEEPER CLAIMS!')
+      gk.action = 'fallen'
+      gk.actionT = 0
+      gk.actionDur = 0.3
+      gk.diveX = null
+      owner.noBall = 0.5
+      return
+    }
+    // Beaten: the keeper is left on the floor and the attacker carries on.
   }
 
   private resolveSave(gk: Athlete) {
@@ -1073,6 +1109,7 @@ export class Match {
     }
 
     for (const a of this.pitchList) if (a.action === 'slide' && !a.slideHit) this.slideContacts(a)
+    for (const a of this.pitchList) if (a.action === 'dive' && a.diveX !== null && !a.diveHit) this.smotherContacts(a)
     if (this.phase !== 'FIRST_HALF' && this.phase !== 'SECOND_HALF') return
 
     if (this.incoming && this.incoming.result !== 'goal') {

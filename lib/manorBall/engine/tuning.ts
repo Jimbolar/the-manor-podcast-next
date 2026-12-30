@@ -15,6 +15,8 @@ export const TUNING = {
   tackleRecovery: ALL,
   /** Keepers stand on the line between ball and goal and come out for one-on-ones; chips punish them. */
   keeperAngles: ALL,
+  /** A keeper dives at the feet of an attacker who carries the ball into the box, instead of letting him walk it in. */
+  keeperSmother: ALL,
   /** Two forwards make diagonal runs in behind the defence when their side has the ball. */
   offBallRuns: ALL,
   /** The camera shakes briefly when the ball hits the post or bar. */

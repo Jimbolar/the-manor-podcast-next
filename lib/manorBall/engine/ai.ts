@@ -198,6 +198,8 @@ function ownerAI(m: Match, a: Athlete, dt: number) {
   }
 }
 
+const SMOTHER_RANGE = 46
+
 function keeperAI(m: Match, a: Athlete, dt: number) {
   const team = m.teams[a.side]
   const b = m.ball
@@ -224,6 +226,23 @@ function keeperAI(m: Match, a: Athlete, dt: number) {
   if (m.dead && m.piece?.type === 'penalty') {
     moveTo(a, gx + inward * 4, CY, 0.8)
     return
+  }
+
+  if (TUNING.keeperSmother && !m.dead && b.owner && b.owner.side !== a.side) {
+    const o = b.owner
+    const oRel = inward * (o.x - gx)
+    const inBox = Math.abs(o.y - CY) < BOX_HALF && oRel < BOX_DEPTH && oRel > -4
+    const gap = dist(a.x, a.y, b.x, b.y)
+    if (inBox && gap < SMOTHER_RANGE) {
+      if (a.action === 'idle' && a.tackleCd <= 0 && m.rng() < 8 * dt) {
+        m.keeperSmother(a)
+        return
+      }
+      // Close enough to go in: stay tight rather than backing off the line.
+      moveTo(a, b.x, b.y, 1)
+      a.sprinting = true
+      return
+    }
   }
 
   const rel = inward * (b.x - gx)

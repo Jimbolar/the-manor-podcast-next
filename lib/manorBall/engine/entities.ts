@@ -62,6 +62,9 @@ export interface Athlete {
   holdT: number
   markId: string | null
   diveTarget: number
+  /** Set when a keeper dives at a carrier's feet; null for a shot-stopping dive. */
+  diveX: number | null
+  diveHit: boolean
 
   hair: string
   skin: string
@@ -166,6 +169,8 @@ export function createAthlete(data: PlayerData, side: Side, slot: number, onPitc
     holdT: 0,
     markId: null,
     diveTarget: 0,
+    diveX: null,
+    diveHit: false,
     hair,
     skin,
   }

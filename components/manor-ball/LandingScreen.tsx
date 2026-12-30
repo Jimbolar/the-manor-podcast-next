@@ -1,6 +1,5 @@
 'use client'
 
-import Image from 'next/image'
 import type { FixtureBoard } from '@/lib/manorBall/fixtures'
 import type { ControlScheme } from '@/lib/manorBall/storage'
 import type { Fixture, StoredResult, TeamsBySlug } from '@/lib/manorBall/types'
@@ -63,15 +62,19 @@ export default function LandingScreen({ board, fixtures, teams, results, scheme,
             </Panel>
           )}
 
-          <Image
-            src="/images/manor-ball/manor-ball-preview.jpeg"
-            alt="A screenshot of Manor Ball, the Oxford United arcade football game"
-            width={2304}
-            height={1728}
-            sizes="(min-width: 1024px) 480px, 100vw"
-            priority
-            className="h-auto w-full border-2 border-white/10 lg:h-full lg:object-cover"
-          />
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            poster="/images/manor-ball/manor-ball-preview.jpeg"
+            aria-label="Gameplay footage of Manor Ball, the Oxford United arcade football game"
+            className="aspect-square h-auto w-full border-2 border-white/10 object-cover lg:h-full"
+          >
+            <source src="/images/manor-ball/gameplay-loop.webm" type="video/webm" />
+            <source src="/images/manor-ball/gameplay-loop.mp4" type="video/mp4" />
+          </video>
         </div>
       </section>
 
