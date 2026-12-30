@@ -10,9 +10,15 @@ export interface PlayerStats {
   overall: number
 }
 
+export type SkinTone = 'light' | 'medium' | 'dark'
+export type HairColour = 'brown' | 'black' | 'blonde' | 'bald'
+
 export interface PlayerData {
   id: string
   name: string
+  /** Optional appearance; players without these get a look derived from their id. */
+  skin?: SkinTone
+  hair?: HairColour
   position: Position
   number: number
   isStarter: boolean

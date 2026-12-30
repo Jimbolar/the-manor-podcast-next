@@ -1,4 +1,4 @@
-import type { FormationName, Kit, PlayerData, Position, SideSetup, TeamData, TeamStats, UnitRatings } from '../types'
+import type { FormationName, HairColour, Kit, PlayerData, Position, SideSetup, SkinTone, TeamData, TeamStats, UnitRatings } from '../types'
 import { hashString } from './math'
 
 export type Side = 0 | 1
@@ -100,6 +100,9 @@ export interface Ball {
 
 const SKIN = ['#f1c27d', '#e0ac69', '#c68642', '#8d5524', '#ffdbac']
 const HAIR = ['#2b1b0e', '#5a3825', '#caa24a', '#111111', '#8a8a8a', '#b5651d']
+const SKIN_TONES: Record<SkinTone, string> = { light: '#f1c27d', medium: '#c68642', dark: '#8d5524' }
+/** A bald head is drawn by giving the hair the colour of the skin. */
+const HAIR_COLOURS: Record<Exclude<HairColour, 'bald'>, string> = { brown: '#5a3825', black: '#111111', blonde: '#caa24a' }
 
 export function emptyStats(): TeamStats {
   return {
@@ -118,6 +121,8 @@ export function emptyStats(): TeamStats {
 
 export function createAthlete(data: PlayerData, side: Side, slot: number, onPitch: boolean): Athlete {
   const h = hashString(data.id)
+  const skin = (data.skin && SKIN_TONES[data.skin]) || SKIN[(h >>> 4) % SKIN.length]
+  const hair = data.hair === 'bald' ? skin : (data.hair && HAIR_COLOURS[data.hair]) || HAIR[h % HAIR.length]
   return {
     id: data.id,
     side,
@@ -161,8 +166,8 @@ export function createAthlete(data: PlayerData, side: Side, slot: number, onPitc
     holdT: 0,
     markId: null,
     diveTarget: 0,
-    hair: HAIR[h % HAIR.length],
-    skin: SKIN[(h >>> 4) % SKIN.length],
+    hair,
+    skin,
   }
 }
 

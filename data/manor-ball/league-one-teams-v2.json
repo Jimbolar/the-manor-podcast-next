@@ -4354,6 +4354,8 @@
       {
         "id": "oxford-united-7",
         "name": "Jaymie Kuming",
+        "skin": "light",
+        "hair": "brown",
         "position": "GK",
         "number": 1,
         "isStarter": true,
@@ -4368,6 +4370,8 @@
       {
         "id": "oxford-united-6",
         "name": "Brody Spencar",
+        "skin": "medium",
+        "hair": "brown",
         "position": "DEF",
         "number": 15,
         "isStarter": true,
@@ -4382,6 +4386,8 @@
       {
         "id": "oxford-united-25",
         "name": "Mikhal Helyk",
+        "skin": "light",
+        "hair": "brown",
         "position": "DEF",
         "number": 6,
         "isStarter": true,
@@ -4396,6 +4402,8 @@
       {
         "id": "oxford-united-1",
         "name": "Kieron Broun",
+        "skin": "light",
+        "hair": "brown",
         "position": "DEF",
         "number": 3,
         "isStarter": true,
@@ -4410,6 +4418,8 @@
       {
         "id": "oxford-united-4",
         "name": "Jak Kurrie",
+        "skin": "light",
+        "hair": "brown",
         "position": "DEF",
         "number": 26,
         "isStarter": true,
@@ -4424,6 +4434,8 @@
       {
         "id": "oxford-united-2",
         "name": "Kamerun Branagan",
+        "skin": "light",
+        "hair": "brown",
         "position": "MID",
         "number": 8,
         "isStarter": true,
@@ -4438,6 +4450,8 @@
       {
         "id": "oxford-united-18",
         "name": "Jamee Mkdonnell",
+        "skin": "light",
+        "hair": "brown",
         "position": "MID",
         "number": 18,
         "isStarter": true,
@@ -4452,6 +4466,8 @@
       {
         "id": "oxford-united-8",
         "name": "Sireeki Dembele",
+        "skin": "dark",
+        "hair": "black",
         "position": "MID",
         "number": 23,
         "isStarter": true,
@@ -4466,6 +4482,8 @@
       {
         "id": "oxford-united-9",
         "name": "Tilor Woodgram",
+        "skin": "light",
+        "hair": "brown",
         "position": "MID",
         "number": 11,
         "isStarter": true,
@@ -4480,6 +4498,8 @@
       {
         "id": "oxford-united-12",
         "name": "Mo Mihssanga",
+        "skin": "dark",
+        "hair": "black",
         "position": "MID",
         "number": 57,
         "isStarter": true,
@@ -4494,6 +4514,8 @@
       {
         "id": "oxford-united-3",
         "name": "Marc Haris",
+        "skin": "light",
+        "hair": "brown",
         "position": "FWD",
         "number": 9,
         "isStarter": true,
@@ -4510,6 +4532,8 @@
       {
         "id": "oxford-united-19",
         "name": "Gatlin O'Donkaw",
+        "skin": "dark",
+        "hair": "black",
         "position": "FWD",
         "number": 12,
         "isStarter": false,
@@ -4524,6 +4548,8 @@
       {
         "id": "oxford-united-5",
         "name": "Kye Androos",
+        "skin": "medium",
+        "hair": "black",
         "position": "MID",
         "number": 4,
         "isStarter": false,
@@ -4538,6 +4564,8 @@
       {
         "id": "oxford-united-14",
         "name": "Louee Siblie",
+        "skin": "light",
+        "hair": "blonde",
         "position": "MID",
         "number": 17,
         "isStarter": false,
@@ -4552,6 +4580,8 @@
       {
         "id": "oxford-united-17",
         "name": "Luhka Lynch",
+        "skin": "medium",
+        "hair": "brown",
         "position": "MID",
         "number": 32,
         "isStarter": false,
@@ -4566,6 +4596,8 @@
       {
         "id": "oxford-united-15",
         "name": "Aydomo Emaku",
+        "skin": "dark",
+        "hair": "bald",
         "position": "MID",
         "number": 10,
         "isStarter": false,
@@ -4580,6 +4612,8 @@
       {
         "id": "oxford-united-10",
         "name": "Pietr Kyoso",
+        "skin": "dark",
+        "hair": "black",
         "position": "DEF",
         "number": 30,
         "isStarter": false,
@@ -4594,6 +4628,8 @@
       {
         "id": "oxford-united-20",
         "name": "Jeohn Jinwu",
+        "skin": "medium",
+        "hair": "black",
         "position": "MID",
         "number": 7,
         "isStarter": false,

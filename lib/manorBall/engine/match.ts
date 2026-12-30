@@ -860,8 +860,15 @@ export class Match {
   }
 
   doThrow(a: Athlete, ang: number, power: number) {
-    const angle = ang + gauss(this.rng) * (0.04 + (10 - a.passing) * 0.006)
+    // The taker stands beyond the touchline, so the throw has to head into the pitch and release the ball
+    // inside it. Otherwise the ball is still out of play next frame and the throw is given to the other side.
+    const inward = a.y < CY ? 1 : -1
+    const dy = Math.max(inward * Math.sin(ang), 0.2) * inward
+    const angle = Math.atan2(dy, Math.cos(ang)) + gauss(this.rng) * (0.04 + (10 - a.passing) * 0.006)
     this.kickBall(a, angle, 100 + 190 * power, 80 + 60 * power, 'kick', 14)
+    const b = this.ball
+    b.y = b.py = inward === 1 ? Math.max(b.y, 1.5) : Math.min(b.y, PITCH_H - 1.5)
+    b.vy = inward * Math.max(inward * b.vy, 12)
   }
 
   doShoot(a: Athlete, ang: number, power: number, opts: { penalty?: boolean } = {}) {
@@ -1981,7 +1988,7 @@ export class Match {
     this.recCounter++
     if (this.recCounter % 2 !== 0) return
     const all = this.allAthletes
-    const f = new Float32Array(3 + all.length * 6)
+    const f = new Float32Array(3 + all.length * 6 + 2)
     const b = this.ball
     f[0] = b.x
     f[1] = b.y
@@ -1995,6 +2002,8 @@ export class Match {
       f[i++] = a.anim
       f[i++] = a.onPitch ? 1 : 0
     }
+    f[i++] = this.cheer ? this.cheer.side : -1
+    f[i] = this.cheer ? this.cheer.t : 0
     this.recent.push(f)
     if (this.recent.length > REC_MAX) this.recent.shift()
   }
@@ -2053,11 +2062,14 @@ export class Match {
       a.anim = f[i++]
       a.visible = f[i++] === 1
     }
+    const cheerSide = f[i++]
+    this.cheer = cheerSide >= 0 ? { side: cheerSide as Side, t: f[i] } : null
     if (this.replaySkip || this.replayIdx >= frames.length) this.endReplay()
   }
 
   private endReplay() {
     this.restoreSnapshot()
+    this.cheer = null
     for (const a of this.allAthletes) a.visible = a.onPitch
     this.replaySkip = false
     this.input.flush()
